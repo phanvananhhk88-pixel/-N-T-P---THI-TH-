@@ -1,10 +1,2682 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tin học 6 – Học vui, thi tốt</title><style>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tin học 7 – Học vui, thi tốt</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f1f5fa;color:#19304a;font:17px/1.6 system-ui,sans-serif}header{background:#fff;border-bottom:1px solid #dce5ef;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-weight:850;color:#175bb5;font-size:21px}small,.muted{color:#60748a}main{max-width:1180px;margin:28px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#164b9b,#147d9d);color:white;border-radius:24px;padding:30px;margin-bottom:22px}.hero h1{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:10px 0}.hero small{color:#e1f5ff}.panel{background:white;border:1px solid #dce5ef;border-radius:20px;padding:24px;box-shadow:0 8px 25px #19304a09;margin-bottom:18px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{display:block;font-weight:650}input,select,textarea{font:inherit;width:100%;padding:12px;border:1px solid #b9c9db;border-radius:10px;background:white;color:inherit}textarea{min-height:180px;resize:vertical}button{font:inherit;font-weight:700;border:1px solid #c9d7e6;background:white;color:#194d91;border-radius:11px;padding:11px 16px;cursor:pointer}button:hover{background:#edf5ff}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e5a52d;outline-offset:2px}button:disabled{opacity:.45;cursor:default}.primary{background:#1763c6;color:white;border-color:#1763c6}.primary:hover{background:#104c9e}.wide{width:100%}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}.tag{background:#e9f2ff;color:#175bb5;padding:5px 12px;border-radius:30px;font-size:14px;font-weight:700}.option{display:flex;align-items:center;gap:12px;border:1px solid #d5e0ed;border-radius:12px;padding:15px;margin:10px 0;cursor:pointer;font-weight:500}.option:has(input:checked){background:#eaf3ff;border-color:#1763c6}.option input{width:21px;height:21px;flex:none;accent-color:#1763c6}.tf{border-bottom:1px solid #e1e8ef;padding:12px 0}.tf label{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border:1px solid #d5e0ed;border-radius:10px;margin:8px 8px 0 0}.tf input{width:18px;accent-color:#1763c6}.navgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.navgrid button{padding:7px 0;font-size:14px;position:relative}.done{background:#d7f5e8;color:#126446}.current{outline:2px solid #1763c6;outline-offset:1px}.flag:after{content:'★';position:absolute;right:1px;top:-8px;color:#a76500}.marked{background:#fff0c7;color:#805000}.bar{height:10px;background:#e3ebf4;border-radius:20px;overflow:hidden}.bar div{height:100%;background:#16a078;transition:width .2s}.timer{font-size:24px;font-weight:850;font-variant-numeric:tabular-nums;color:#175bb5}.urgent{color:#b42318}.feedback{background:#edf8f2;border-left:4px solid #15966c;padding:16px;border-radius:8px;margin:16px 0;white-space:pre-wrap}.wrong{background:#fff1ed;border-color:#c64c36}pre{background:#f0f5fb;border-radius:12px;padding:18px;overflow:auto;font:16px/1.6 monospace}h2{line-height:1.45}p{margin:10px 0}.question{white-space:pre-wrap}.stat{font-size:32px;font-weight:850;color:#175bb5}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats>div{background:#f0f5fb;border-radius:12px;padding:16px}footer{text-align:center;color:#60748a;font-size:13px;padding:20px}details{margin:12px 0}summary{cursor:pointer;font-weight:700}#savewarn{color:#a33} @media(max-width:760px){.layout,.fields{grid-template-columns:1fr}.panel{padding:17px}.hero{padding:22px}.stats{grid-template-columns:1fr}.navgrid{grid-template-columns:repeat(10,1fr)}main{margin:15px auto}.row button{flex-grow:1}}@media print{header,footer,button{display:none!important}body{background:white}.panel{box-shadow:none}}
-.analysisrow{margin:12px 0;display:grid;gap:6px}.analysisrow span{font-size:.9rem;color:#52647a}textarea{width:100%;min-height:80px} @media(max-width:480px){main{padding:0 10px}.panel{padding:12px}.navgrid{grid-template-columns:repeat(7,minmax(0,1fr))}.option{padding:12px;overflow-wrap:anywhere}.row>*{min-width:0}input,select,textarea{font-size:16px}button{min-height:44px} .layout>*{min-width:0}} </style></head><body><header><div class="brand">▣ TIN HỌC 6 <small> / Học vui, thi tốt 3.0</small></div><div id="status" class="muted">● Học ngoại tuyến</div></header><main id="app"></main><footer>Kết nối tri thức với cuộc sống · Học kì I · 2026–2027<br>Dữ liệu lưu trên thiết bị này, không gửi lên máy chủ.</footer><script id="bank" type="application/json">{"title": "ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KÌ I – MÔN TIN HỌC 6 – NĂM HỌC 2026–2027", "subject": "Tin học", "grade": 6, "school_year": "2026–2027", "semester": 1, "source_file": "DE_CUONG_ON_TAP_TIN_HOC_6_CHKI_DA_SUA_PHAN_III.docx", "scope": "Ôn tập cuối học kì I", "source_note": "Trích nguyên văn tài liệu mới; chưa có biểu điểm hoặc ma trận mức độ.", "topics": [{"id": 1, "name": "Máy tính và cộng đồng"}, {"id": 2, "name": "Mạng máy tính và Internet"}, {"id": 3, "name": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin"}], "study_notes": [], "assets": {}, "questions": [{"id": "TIN6-HKI-I-01", "section": "I", "source_number": 1, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Bản tin dự báo thời tiết có nội dung “Ngày mai trời nắng, nhiệt độ 30°C” được in trên một tờ giấy. Trong tình huống này, nội dung dự báo và tờ giấy lần lượt là gì?", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Thông tin và vật mang tin."}, {"id": "B", "text": "Dữ liệu và thiết bị số."}, {"id": "C", "text": "Vật mang tin và thông tin."}, {"id": "D", "text": "Thiết bị số và dữ liệu."}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Thông tin và vật mang tin."}, {"id": "TIN6-HKI-I-02", "section": "I", "source_number": 2, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Các hoạt động cơ bản trong quá trình xử lí thông tin của con người được nêu đầy đủ ở phương án nào?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Thu nhận, lưu trữ, xử lí và truyền thông tin."}, {"id": "B", "text": "Thu nhận, lắp ráp, kết nối và truyền thông tin."}, {"id": "C", "text": "Lưu trữ, cài đặt, xử lí và kết nối thông tin."}, {"id": "D", "text": "Thu nhận, kết nối Internet, lưu trữ và truyền thông tin."}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Thu nhận, lưu trữ, xử lí và truyền thông tin."}, {"id": "TIN6-HKI-I-03", "section": "I", "source_number": 3, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Đơn vị nhỏ nhất dùng để biểu diễn và lưu trữ thông tin trong máy tính là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.15; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Byte"}, {"id": "B", "text": "Kilobyte"}, {"id": "C", "text": "Bit"}, {"id": "D", "text": "Megabyte"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Bit"}, {"id": "TIN6-HKI-I-04", "section": "I", "source_number": 4, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Theo cách tính gần đúng trong sách giáo khoa, 1 GB xấp xỉ bằng bao nhiêu byte?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.16; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "1 nghìn byte"}, {"id": "B", "text": "1 triệu byte"}, {"id": "C", "text": "1 triệu tỉ byte"}, {"id": "D", "text": "1 tỉ byte"}], "answer": "D", "explanation": "Đáp án theo tài liệu: D. 1 tỉ byte"}, {"id": "TIN6-HKI-I-05", "section": "I", "source_number": 5, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Mạng máy tính có lợi ích gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.17; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Chia sẻ thông tin và tài nguyên."}, {"id": "B", "text": "Chỉ dùng để lưu trữ dữ liệu."}, {"id": "C", "text": "Chỉ dùng để soạn thảo văn bản."}, {"id": "D", "text": "Chỉ dùng để chơi trò chơi."}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Chia sẻ thông tin và tài nguyên."}, {"id": "TIN6-HKI-I-06", "section": "I", "source_number": 6, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Thiết bị nào dùng để kết nối các thiết bị trong mạng máy tính?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.18; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Máy in"}, {"id": "B", "text": "Máy tính xách tay"}, {"id": "C", "text": "Điện thoại thông minh"}, {"id": "D", "text": "Bộ chuyển mạch (Switch)"}], "answer": "D", "explanation": "Đáp án theo tài liệu: D. Bộ chuyển mạch (Switch)"}, {"id": "TIN6-HKI-I-07", "section": "I", "source_number": 7, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Khi nào mạng không dây tiện dụng hơn mạng có dây?", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.19; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Máy tính để bàn cố định"}, {"id": "B", "text": "Máy tính xách tay di chuyển"}, {"id": "C", "text": "Máy tính không có kết nối không dây"}, {"id": "D", "text": "Thiết bị cần dùng dây mạng"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Máy tính xách tay di chuyển"}, {"id": "TIN6-HKI-I-08", "section": "I", "source_number": 8, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Ưu điểm của mạng không dây là gì?", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.20; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Không cần thiết bị mạng"}, {"id": "B", "text": "Luôn có tốc độ cao hơn"}, {"id": "C", "text": "Dễ di chuyển, không cần dây cáp"}, {"id": "D", "text": "Không bị gián đoạn kết nối"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Dễ di chuyển, không cần dây cáp"}, {"id": "TIN6-HKI-I-09", "section": "I", "source_number": 9, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "World Wide Web (WWW) là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Phần mềm soạn thảo văn bản"}, {"id": "B", "text": "Mạng thông tin toàn cầu"}, {"id": "C", "text": "Thiết bị kết nối mạng"}, {"id": "D", "text": "Địa chỉ thư điện tử"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Mạng thông tin toàn cầu"}, {"id": "TIN6-HKI-I-10", "section": "I", "source_number": 10, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Phần mềm truy cập trang web gọi là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.22; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Trình duyệt web"}, {"id": "B", "text": "Máy tìm kiếm"}, {"id": "C", "text": "Bộ xử lí"}, {"id": "D", "text": "Phần mềm diệt virus"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Trình duyệt web"}, {"id": "TIN6-HKI-I-11", "section": "I", "source_number": 11, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Ưu điểm của thư điện tử là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.23; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Không cần kết nối Internet"}, {"id": "B", "text": "Gửi nhanh, tiết kiệm thời gian"}, {"id": "C", "text": "Không gửi được tệp đính kèm"}, {"id": "D", "text": "Người nhận luôn đọc ngay"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Gửi nhanh, tiết kiệm thời gian"}, {"id": "TIN6-HKI-I-12", "section": "I", "source_number": 12, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Từ khóa nào phù hợp để tìm thời tiết Đồng Nai?", "level": "vận dụng", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Mạng Internet"}, {"id": "B", "text": "Thông tin thời tiết"}, {"id": "C", "text": "Thời tiết Đồng Nai hôm nay"}, {"id": "D", "text": "Máy tính"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Thời tiết Đồng Nai hôm nay"}, {"id": "TIN6-HKI-I-13", "section": "I", "source_number": 13, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Nội dung dòng chữ “Ngày mai trời mưa” cho con người biết điều gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Thông tin"}, {"id": "B", "text": "Vật mang tin"}, {"id": "C", "text": "Thiết bị số"}, {"id": "D", "text": "Phần mềm"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Thông tin"}, {"id": "TIN6-HKI-I-14", "section": "I", "source_number": 14, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Bước nào thường được thực hiện đầu tiên khi xử lí thông tin?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Lưu trữ thông tin"}, {"id": "B", "text": "Thu nhận thông tin"}, {"id": "C", "text": "Truyền thông tin"}, {"id": "D", "text": "Xử lí thông tin"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Thu nhận thông tin"}, {"id": "TIN6-HKI-I-15", "section": "I", "source_number": 15, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Đơn vị nhỏ nhất dùng để biểu diễn thông tin trong máy tính là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.3; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Byte"}, {"id": "B", "text": "Kilobyte"}, {"id": "C", "text": "Bit"}, {"id": "D", "text": "Megabyte"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Bit"}, {"id": "TIN6-HKI-I-16", "section": "I", "source_number": 16, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Một gigabyte (GB) xấp xỉ bằng bao nhiêu byte?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.4; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Một nghìn byte"}, {"id": "B", "text": "Một triệu byte"}, {"id": "C", "text": "Một tỉ byte"}, {"id": "D", "text": "Một nghìn tỉ byte"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Một tỉ byte"}, {"id": "TIN6-HKI-I-17", "section": "I", "source_number": 17, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Mạng máy tính giúp người dùng thực hiện việc nào sau đây?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.5; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Chia sẻ dữ liệu giữa các máy tính"}, {"id": "B", "text": "Tăng tốc độ xử lí của máy tính"}, {"id": "C", "text": "Tăng dung lượng bộ nhớ máy tính"}, {"id": "D", "text": "Thay thế hệ điều hành máy tính"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Chia sẻ dữ liệu giữa các máy tính"}, {"id": "TIN6-HKI-I-18", "section": "I", "source_number": 18, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Thiết bị nào sau đây dùng để kết nối các máy tính trong mạng?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.6; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Bàn phím"}, {"id": "B", "text": "Màn hình"}, {"id": "C", "text": "Switch"}, {"id": "D", "text": "Loa máy tính"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Switch"}, {"id": "TIN6-HKI-I-19", "section": "I", "source_number": 19, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Trường hợp nào mạng không dây thuận tiện hơn mạng có dây?", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.7; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Máy tính đặt cố định"}, {"id": "B", "text": "Máy tính thường xuyên di chuyển"}, {"id": "C", "text": "Máy tính kết nối bằng cáp"}, {"id": "D", "text": "Máy tính không cần kết nối mạng"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Máy tính thường xuyên di chuyển"}, {"id": "TIN6-HKI-I-20", "section": "I", "source_number": 20, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Ưu điểm nào phù hợp với mạng không dây?", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.8; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Không cần dây nối đến thiết bị"}, {"id": "B", "text": "Không cần thiết bị mạng"}, {"id": "C", "text": "Luôn có tốc độ nhanh hơn"}, {"id": "D", "text": "Không bao giờ bị mất kết nối"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Không cần dây nối đến thiết bị"}, {"id": "TIN6-HKI-I-21", "section": "I", "source_number": 21, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Tập hợp các trang web có liên quan được gọi là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Trình duyệt web"}, {"id": "B", "text": "Máy tìm kiếm"}, {"id": "C", "text": "Website"}, {"id": "D", "text": "Thư điện tử"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Website"}, {"id": "TIN6-HKI-I-22", "section": "I", "source_number": 22, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Phần mềm dùng để truy cập các trang web là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.10; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Trình duyệt web"}, {"id": "B", "text": "Máy tìm kiếm"}, {"id": "C", "text": "Phần mềm vẽ"}, {"id": "D", "text": "Phần mềm bảng tính"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Trình duyệt web"}, {"id": "TIN6-HKI-I-23", "section": "I", "source_number": 23, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Ưu điểm của thư điện tử là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận", "Gần trùng nội dung với câu I.11; giữ nguyên nguồn"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Gửi thư nhanh chóng"}, {"id": "B", "text": "Không cần kết nối Internet"}, {"id": "C", "text": "Người nhận phải đọc ngay"}, {"id": "D", "text": "Không bao giờ có thư rác"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Gửi thư nhanh chóng"}, {"id": "TIN6-HKI-I-24", "section": "I", "source_number": 24, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Muốn tìm cách phòng tránh bệnh sốt xuất huyết, từ khóa nào phù hợp nhất?", "level": "vận dụng", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Sức khỏe"}, {"id": "B", "text": "Bệnh truyền nhiễm"}, {"id": "C", "text": "Phòng tránh sốt xuất huyết"}, {"id": "D", "text": "Tìm kiếm Internet"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Phòng tránh sốt xuất huyết"}, {"id": "TIN6-HKI-I-25", "section": "I", "source_number": 25, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Một byte gồm bao nhiêu bit?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "2 bit"}, {"id": "B", "text": "4 bit"}, {"id": "C", "text": "8 bit"}, {"id": "D", "text": "16 bit"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. 8 bit"}, {"id": "TIN6-HKI-I-26", "section": "I", "source_number": 26, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Theo cách tính gần đúng, 1 KB xấp xỉ bằng bao nhiêu byte?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "1 nghìn byte"}, {"id": "B", "text": "1 triệu byte"}, {"id": "C", "text": "1 tỉ byte"}, {"id": "D", "text": "1 triệu tỉ byte"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. 1 nghìn byte"}, {"id": "TIN6-HKI-I-27", "section": "I", "source_number": 27, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Theo cách tính gần đúng, 1 MB xấp xỉ bằng bao nhiêu byte?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "1 nghìn byte"}, {"id": "B", "text": "1 triệu byte"}, {"id": "C", "text": "1 tỉ byte"}, {"id": "D", "text": "1 nghìn tỉ byte"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. 1 triệu byte"}, {"id": "TIN6-HKI-I-28", "section": "I", "source_number": 28, "type": "single_choice", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Đơn vị nào sau đây lớn hơn MB?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Bit"}, {"id": "B", "text": "Byte"}, {"id": "C", "text": "KB"}, {"id": "D", "text": "GB"}], "answer": "D", "explanation": "Đáp án theo tài liệu: D. GB"}, {"id": "TIN6-HKI-I-29", "section": "I", "source_number": 29, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Thiết bị nào hỗ trợ các thiết bị không dây kết nối vào mạng?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Máy in"}, {"id": "B", "text": "Access Point"}, {"id": "C", "text": "Bàn phím"}, {"id": "D", "text": "Loa"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Access Point"}, {"id": "TIN6-HKI-I-30", "section": "I", "source_number": 30, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Bộ phận nào thường dùng để kết nối có dây giữa máy tính và thiết bị mạng?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Cáp mạng"}, {"id": "B", "text": "Màn hình"}, {"id": "C", "text": "Chuột"}, {"id": "D", "text": "Tai nghe"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Cáp mạng"}, {"id": "TIN6-HKI-I-31", "section": "I", "source_number": 31, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Đặc điểm nào mô tả đúng Internet?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Chỉ kết nối máy tính trong một phòng"}, {"id": "B", "text": "Kết nối nhiều mạng máy tính trên phạm vi toàn cầu"}, {"id": "C", "text": "Chỉ dùng để chơi trò chơi"}, {"id": "D", "text": "Không hỗ trợ trao đổi thông tin"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Kết nối nhiều mạng máy tính trên phạm vi toàn cầu"}, {"id": "TIN6-HKI-I-32", "section": "I", "source_number": 32, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Công dụng chính của máy tìm kiếm là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Tạo mạng máy tính"}, {"id": "B", "text": "Tìm thông tin trên Internet theo từ khóa"}, {"id": "C", "text": "Soạn thảo văn bản"}, {"id": "D", "text": "Quét virus ngoại tuyến"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Tìm thông tin trên Internet theo từ khóa"}, {"id": "TIN6-HKI-I-33", "section": "I", "source_number": 33, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Khi muốn tìm cách tiết kiệm điện trong gia đình, từ khóa nào phù hợp nhất?", "level": "vận dụng", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Gia đình"}, {"id": "B", "text": "Điện"}, {"id": "C", "text": "Cách tiết kiệm điện trong gia đình"}, {"id": "D", "text": "Máy tính"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Cách tiết kiệm điện trong gia đình"}, {"id": "TIN6-HKI-I-34", "section": "I", "source_number": 34, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Sau khi nhập từ khóa vào ô tìm kiếm, người dùng thường làm gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Nhấn Enter để thực hiện tìm kiếm"}, {"id": "B", "text": "Tắt máy tính"}, {"id": "C", "text": "Rút dây mạng"}, {"id": "D", "text": "Xóa trình duyệt"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Nhấn Enter để thực hiện tìm kiếm"}, {"id": "TIN6-HKI-I-35", "section": "I", "source_number": 35, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Khi xem kết quả tìm kiếm, người dùng nên làm gì?", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Tin mọi kết quả ngay lập tức"}, {"id": "B", "text": "Kiểm tra nguồn và mức độ đáng tin cậy"}, {"id": "C", "text": "Chọn kết quả đầu tiên trong mọi trường hợp"}, {"id": "D", "text": "Chia sẻ ngay mà không đọc"}], "answer": "B", "explanation": "Đáp án theo tài liệu: B. Kiểm tra nguồn và mức độ đáng tin cậy"}, {"id": "TIN6-HKI-I-36", "section": "I", "source_number": 36, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Điều kiện thường cần có để sử dụng thư điện tử là gì?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Tài khoản thư điện tử và kết nối Internet"}, {"id": "B", "text": "Máy in màu"}, {"id": "C", "text": "Máy chiếu"}, {"id": "D", "text": "Cáp HDMI"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Tài khoản thư điện tử và kết nối Internet"}, {"id": "TIN6-HKI-I-37", "section": "I", "source_number": 37, "type": "single_choice", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Khi nhận thư từ người lạ có liên kết đáng ngờ, em nên làm gì?", "level": "vận dụng", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Nhấn vào ngay"}, {"id": "B", "text": "Chuyển tiếp cho tất cả bạn bè"}, {"id": "C", "text": "Không tùy tiện mở liên kết hoặc tệp đính kèm"}, {"id": "D", "text": "Cung cấp mật khẩu"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Không tùy tiện mở liên kết hoặc tệp đính kèm"}, {"id": "TIN6-HKI-I-38", "section": "I", "source_number": 38, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Thiết bị nào KHÔNG phải thiết bị mạng thường gặp?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Switch"}, {"id": "B", "text": "Access Point"}, {"id": "C", "text": "Cáp nối"}, {"id": "D", "text": "Bút chì"}], "answer": "D", "explanation": "Đáp án theo tài liệu: D. Bút chì"}, {"id": "TIN6-HKI-I-39", "section": "I", "source_number": 39, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Một phòng máy muốn chia sẻ máy in có cổng mạng cho nhiều máy tính. Cách kết nối phù hợp là gì?", "level": "vận dụng", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Kết nối máy in và các máy tính với thiết bị mạng phù hợp"}, {"id": "B", "text": "Chỉ cắm máy in vào ổ điện"}, {"id": "C", "text": "Đặt máy in cạnh máy tính"}, {"id": "D", "text": "Tắt Switch"}], "answer": "A", "explanation": "Đáp án theo tài liệu: A. Kết nối máy in và các máy tính với thiết bị mạng phù hợp"}, {"id": "TIN6-HKI-I-40", "section": "I", "source_number": 40, "type": "single_choice", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Phát biểu nào đúng về Internet?", "level": "nhận biết", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "options": [{"id": "A", "text": "Mọi thông tin trên Internet đều chính xác"}, {"id": "B", "text": "Internet chỉ phục vụ giải trí"}, {"id": "C", "text": "Internet hỗ trợ học tập, trao đổi và tìm kiếm thông tin"}, {"id": "D", "text": "Internet không có thông tin hình ảnh"}], "answer": "C", "explanation": "Đáp án theo tài liệu: C. Internet hỗ trợ học tập, trao đổi và tìm kiếm thông tin"}, {"id": "TIN6-HKI-II-01", "section": "II", "source_number": 1, "type": "true_false_group", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Internet kết nối các mạng máy tính trên toàn thế giới và mang lại nhiều lợi ích trong học tập, công việc và cuộc sống.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": false, "c": true, "d": false}, "statements": [{"id": "a", "text": "Internet giúp người dùng trao đổi thông tin và liên lạc với nhau.", "answer": true}, {"id": "b", "text": "Internet chỉ cung cấp thông tin dưới dạng văn bản.", "answer": false}, {"id": "c", "text": "Internet có thể được sử dụng để học tập, tìm kiếm thông tin và giải trí.", "answer": true}, {"id": "d", "text": "Mọi thông tin trên Internet đều chính xác và đáng tin cậy.", "answer": false}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Sai"}, {"id": "TIN6-HKI-II-02", "section": "II", "source_number": 2, "type": "true_false_group", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Một phòng máy có hai máy tính, một máy in có cổng kết nối mạng và một Switch. Nhà trường muốn kết nối các thiết bị này thành mạng máy tính để chia sẻ tài nguyên.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": true, "d": false}, "statements": [{"id": "a", "text": "Có thể kết nối mỗi máy tính với Switch bằng dây cáp mạng.", "answer": true}, {"id": "b", "text": "Có thể kết nối máy in có cổng mạng với Switch bằng dây cáp mạng.", "answer": true}, {"id": "c", "text": "Switch giúp kết nối các thiết bị trong mạng máy tính với nhau.", "answer": true}, {"id": "d", "text": "Chỉ cần cắm máy in vào ổ điện là các máy tính có thể dùng chung máy in, không cần kết nối mạng.", "answer": false}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Đúng, d) Sai"}, {"id": "TIN6-HKI-II-03", "section": "II", "source_number": 3, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Khi cần tìm thông tin trên Internet, người dùng có thể sử dụng máy tìm kiếm bằng cách nhập từ khóa phù hợp.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Máy tìm kiếm giúp tìm thông tin dựa trên từ khóa do người dùng nhập.", "answer": true}, {"id": "b", "text": "Kết quả tìm kiếm có thể là danh sách các trang web liên quan.", "answer": true}, {"id": "c", "text": "Máy tìm kiếm chỉ tìm được thông tin dưới dạng hình ảnh.", "answer": false}, {"id": "d", "text": "Từ khóa càng phù hợp với nội dung cần tìm thì kết quả tìm kiếm thường càng hữu ích.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-II-04", "section": "II", "source_number": 4, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Thư điện tử là phương tiện giúp người dùng gửi và nhận thư qua Internet, đồng thời có thể trao đổi các tệp đính kèm.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": true, "d": false}, "statements": [{"id": "a", "text": "Thư điện tử có thể gửi nhanh và tiết kiệm thời gian so với thư truyền thống.", "answer": true}, {"id": "b", "text": "Thư điện tử có thể gửi kèm tệp như hình ảnh hoặc tài liệu.", "answer": true}, {"id": "c", "text": "Muốn sử dụng thư điện tử, người dùng thường cần có tài khoản thư điện tử.", "answer": true}, {"id": "d", "text": "Thư điện tử không có nguy cơ nhận thư rác hoặc thư giả mạo.", "answer": false}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Đúng, d) Sai"}, {"id": "TIN6-HKI-II-05", "section": "II", "source_number": 5, "type": "true_false_group", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Hiện nay, học sinh có thể sử dụng Internet để tìm tài liệu, học trực tuyến, trao đổi thông tin và phục vụ nhiều hoạt động trong cuộc sống.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": false, "c": true, "d": true}, "statements": [{"id": "a", "text": "Internet kết nối nhiều mạng máy tính trên phạm vi toàn cầu.", "answer": true}, {"id": "b", "text": "Internet chỉ phục vụ việc giải trí.", "answer": false}, {"id": "c", "text": "Internet hỗ trợ trao đổi thông tin ở xa.", "answer": true}, {"id": "d", "text": "Người dùng có thể tìm kiếm tài liệu học tập trên Internet.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"}, {"id": "TIN6-HKI-II-06", "section": "II", "source_number": 6, "type": "true_false_group", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Trong phòng máy tính của trường, nhiều máy tính và một số thiết bị như máy in, Switch, Router được sử dụng để trao đổi dữ liệu và chia sẻ tài nguyên.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Máy tính là thiết bị đầu cuối trong mạng.", "answer": true}, {"id": "b", "text": "Switch là thiết bị kết nối mạng.", "answer": true}, {"id": "c", "text": "Router là phần mềm soạn thảo văn bản.", "answer": false}, {"id": "d", "text": "Có thể kết nối máy tính với thiết bị mạng phù hợp để tạo thành mạng.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-II-07", "section": "II", "source_number": 7, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Khi cần tìm tài liệu học tập, hình ảnh hoặc thông tin về một chủ đề, người dùng có thể sử dụng máy tìm kiếm và nhập từ khóa phù hợp.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": false, "c": true, "d": false}, "statements": [{"id": "a", "text": "Người dùng nhập từ khóa để tìm thông tin.", "answer": true}, {"id": "b", "text": "Máy tìm kiếm chỉ tìm được văn bản.", "answer": false}, {"id": "c", "text": "Kết quả tìm kiếm có thể gồm các liên kết trang web.", "answer": true}, {"id": "d", "text": "Mọi kết quả tìm kiếm đều chính xác và đáng tin cậy.", "answer": false}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Sai"}, {"id": "TIN6-HKI-II-08", "section": "II", "source_number": 8, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Trong học tập và công việc, thư điện tử được sử dụng để gửi, nhận nội dung và trao đổi tệp qua mạng Internet.", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Thư điện tử có thể gửi kèm tệp.", "answer": true}, {"id": "b", "text": "Gửi thư điện tử thường nhanh hơn thư giấy.", "answer": true}, {"id": "c", "text": "Người nhận bắt buộc phải đọc thư ngay khi gửi.", "answer": false}, {"id": "d", "text": "Thư điện tử có thể gặp thư rác.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-II-09", "section": "II", "source_number": 9, "type": "true_false_group", "topic_id": 1, "topic": "Máy tính và cộng đồng", "content": "Một byte gồm 8 bit. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Một byte gồm 8 bit.", "answer": true}, {"id": "b", "text": "Bit là đơn vị nhỏ nhất dùng để biểu diễn thông tin trong máy tính.", "answer": true}, {"id": "c", "text": "Một byte gồm 8 kilobyte.", "answer": false}, {"id": "d", "text": "Các đơn vị đo dung lượng thông tin gồm byte, kilobyte, megabyte, gigabyte.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-II-10", "section": "II", "source_number": 10, "type": "true_false_group", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Mạng không dây cho phép các thiết bị kết nối và trao đổi dữ liệu mà không cần dây cáp mạng. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": false, "c": true, "d": true}, "statements": [{"id": "a", "text": "Mạng không dây truyền dữ liệu bằng sóng vô tuyến.", "answer": true}, {"id": "b", "text": "Mạng không dây không cần bất kỳ thiết bị mạng nào để hoạt động.", "answer": false}, {"id": "c", "text": "Bộ định tuyến không dây (router Wi-Fi) có thể giúp thiết bị kết nối mạng không dây.", "answer": true}, {"id": "d", "text": "Thiết bị kết nối Wi-Fi có thể truy cập mạng mà không cần cắm dây cáp mạng trực tiếp.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"}, {"id": "TIN6-HKI-II-11", "section": "II", "source_number": 11, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Website là tập hợp các trang web có liên quan với nhau. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Website thường gồm nhiều trang web có liên quan.", "answer": true}, {"id": "b", "text": "Trang chủ thường là trang đầu tiên khi truy cập một website.", "answer": true}, {"id": "c", "text": "Mỗi website bắt buộc chỉ có duy nhất một trang web.", "answer": false}, {"id": "d", "text": "Có thể sử dụng trình duyệt web để truy cập website.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-II-12", "section": "II", "source_number": 12, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Trình duyệt web và máy tìm kiếm hỗ trợ người dùng khai thác thông tin trên Internet. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Trình duyệt web là phần mềm dùng để truy cập các trang web.", "answer": true}, {"id": "b", "text": "Máy tìm kiếm hỗ trợ người dùng tìm thông tin theo từ khóa.", "answer": true}, {"id": "c", "text": "Trình duyệt web và máy tìm kiếm là cùng một loại phần mềm.", "answer": false}, {"id": "d", "text": "Người dùng có thể sử dụng máy tìm kiếm thông qua trình duyệt web.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-II-13", "section": "II", "source_number": 13, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Từ khóa có vai trò quan trọng khi tìm kiếm thông tin trên Internet. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": true, "d": false}, "statements": [{"id": "a", "text": "Từ khóa cần phù hợp với thông tin người dùng muốn tìm.", "answer": true}, {"id": "b", "text": "Từ khóa càng liên quan đến nội dung cần tìm thì kết quả thường càng hữu ích.", "answer": true}, {"id": "c", "text": "Có thể sử dụng một cụm từ ngắn gọn làm từ khóa tìm kiếm.", "answer": true}, {"id": "d", "text": "Nhập từ khóa không liên quan sẽ luôn giúp tìm được kết quả chính xác hơn.", "answer": false}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Đúng, d) Sai"}, {"id": "TIN6-HKI-II-14", "section": "II", "source_number": 14, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Các bước tìm kiếm thông tin trên Internet bằng máy tìm kiếm. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": true, "d": false}, "statements": [{"id": "a", "text": "Mở trình duyệt web để truy cập Internet.", "answer": true}, {"id": "b", "text": "Truy cập trang web của máy tìm kiếm.", "answer": true}, {"id": "c", "text": "Nhập từ khóa vào ô tìm kiếm rồi nhấn Enter.", "answer": true}, {"id": "d", "text": "Sau khi có kết quả, không cần xem nội dung mà phải chọn ngay kết quả đầu tiên.", "answer": false}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Đúng, d) Sai"}, {"id": "TIN6-HKI-II-15", "section": "II", "source_number": 15, "type": "true_false_group", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Sử dụng thư điện tử an toàn. Hãy xác định Đúng hoặc Sai cho từng ý:", "level": "thông hiểu", "points": null, "grading_mode": "automatic", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": {"a": true, "b": true, "c": false, "d": true}, "statements": [{"id": "a", "text": "Không nên tùy tiện mở tệp đính kèm hoặc liên kết đáng ngờ trong thư điện tử.", "answer": true}, {"id": "b", "text": "Cần kiểm tra người gửi và nội dung thư khi nhận được thư lạ.", "answer": true}, {"id": "c", "text": "Có thể chia sẻ mật khẩu thư điện tử cho người khác để họ đăng nhập giúp.", "answer": false}, {"id": "d", "text": "Liên kết giả mạo có thể dẫn người dùng đến trang web lừa đảo.", "answer": true}], "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"}, {"id": "TIN6-HKI-III-01", "section": "III", "source_number": 1, "type": "essay", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Em hãy nêu một ví dụ trong học tập hoặc cuộc sống mà sử dụng mạng không dây thuận tiện hơn mạng có dây. Vì sao em cho rằng mạng không dây thuận tiện hơn?", "level": "vận dụng", "points": null, "grading_mode": "manual", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": "Nêu ví dụ phù hợp; giải thích mạng không dây thuận tiện vì thiết bị có thể di chuyển, không cần dây cáp nối trực tiếp.", "explanation": "Nêu ví dụ phù hợp; giải thích mạng không dây thuận tiện vì thiết bị có thể di chuyển, không cần dây cáp nối trực tiếp."}, {"id": "TIN6-HKI-III-02", "section": "III", "source_number": 2, "type": "essay", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "An dùng máy tính xách tay để học ở nhiều vị trí khác nhau trong lớp và cần kết nối Internet. Theo em, An nên sử dụng mạng có dây hay mạng không dây? Vì sao?", "level": "vận dụng", "points": null, "grading_mode": "manual", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": "Chọn mạng không dây; giải thích thiết bị có thể di chuyển, truy cập mạng mà không cần dây cáp nối trực tiếp.", "explanation": "Chọn mạng không dây; giải thích thiết bị có thể di chuyển, truy cập mạng mà không cần dây cáp nối trực tiếp."}, {"id": "TIN6-HKI-III-03", "section": "III", "source_number": 3, "type": "essay", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Em muốn tìm hiểu những lợi ích của cây xanh đối với cuộc sống. a) Em hãy xác định từ khóa tìm kiếm phù hợp. b) Trình bày các bước để thực hiện tìm kiếm thông tin đó trên Internet dựa vào từ khóa đã chọn ở câu a.", "level": "vận dụng", "points": null, "grading_mode": "manual", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": "Từ khóa ví dụ: “lợi ích của cây xanh”. Các bước: truy cập máy tìm kiếm (ví dụ www.google.com); nhập từ khóa vào ô tìm kiếm; nhấn Enter; xem và chọn nội dung phù hợp.", "explanation": "Từ khóa ví dụ: “lợi ích của cây xanh”. Các bước: truy cập máy tìm kiếm (ví dụ www.google.com); nhập từ khóa vào ô tìm kiếm; nhấn Enter; xem và chọn nội dung phù hợp."}, {"id": "TIN6-HKI-III-04", "section": "III", "source_number": 4, "type": "essay", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Em muốn tìm hiểu cách tiết kiệm điện trong gia đình. a) Em hãy xác định từ khóa tìm kiếm phù hợp. b) Trình bày các bước để thực hiện tìm kiếm thông tin đó trên Internet dựa vào từ khóa đã chọn ở câu a.", "level": "vận dụng", "points": null, "grading_mode": "manual", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": "Từ khóa ví dụ: “cách tiết kiệm điện trong gia đình”. Truy cập máy tìm kiếm; nhập từ khóa; nhấn Enter; xem và chọn kết quả phù hợp.", "explanation": "Từ khóa ví dụ: “cách tiết kiệm điện trong gia đình”. Truy cập máy tìm kiếm; nhập từ khóa; nhấn Enter; xem và chọn kết quả phù hợp."}, {"id": "TIN6-HKI-III-05", "section": "III", "source_number": 5, "type": "essay", "topic_id": 2, "topic": "Mạng máy tính và Internet", "content": "Trong một buổi học ngoài sân trường, học sinh sử dụng máy tính để truy cập Internet. Có lúc các em cần di chuyển đến vị trí khác nhưng vẫn tiếp tục truy cập mạng. Theo em, trong tình huống này mạng không dây và mạng có dây loại nào tiện dụng hơn? Vì sao?", "level": "vận dụng", "points": null, "grading_mode": "manual", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": "Mạng không dây tiện dụng hơn; thiết bị có thể di chuyển mà không cần dây cáp nối trực tiếp.", "explanation": "Mạng không dây tiện dụng hơn; thiết bị có thể di chuyển mà không cần dây cáp nối trực tiếp."}, {"id": "TIN6-HKI-III-06", "section": "III", "source_number": 6, "type": "essay", "topic_id": 3, "topic": "Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", "content": "Em muốn xem dự báo thời tiết tại Đà Lạt vào ngày mai. a) Em hãy xác định từ khóa tìm kiếm phù hợp. b) Trình bày các bước để thực hiện tìm kiếm thông tin đó trên Internet dựa vào từ khóa đã chọn ở câu a.", "level": "vận dụng", "points": null, "grading_mode": "manual", "review_flags": ["Chưa có biểu điểm gốc", "Chủ đề và mức độ đề xuất, cần xác nhận"], "supplementary": false, "assets": [], "answer": "Từ khóa ví dụ: “dự báo thời tiết Đà Lạt ngày mai”. Truy cập máy tìm kiếm; nhập từ khóa; nhấn Enter; chọn nội dung phù hợp. Học sinh làm cách khác nếu đúng vẫn được chấp nhận.", "explanation": "Từ khóa ví dụ: “dự báo thời tiết Đà Lạt ngày mai”. Truy cập máy tìm kiếm; nhập từ khóa; nhấn Enter; chọn nội dung phù hợp. Học sinh làm cách khác nếu đúng vẫn được chấp nhận."}], "source_answer_text": ["V. ĐÁP ÁN VÀ GỢI Ý TRẢ LỜI (DÀNH CHO GIÁO VIÊN)", "1. Đáp án trắc nghiệm nhiều lựa chọn", "Câu 1: A     Câu 2: A     Câu 3: C     Câu 4: D     Câu 5: A", "Câu 6: D     Câu 7: B     Câu 8: C     Câu 9: B     Câu 10: A", "Câu 11: B     Câu 12: C     Câu 13: A     Câu 14: B     Câu 15: C", "Câu 16: C     Câu 17: A     Câu 18: C     Câu 19: B     Câu 20: A", "Câu 21: C     Câu 22: A     Câu 23: A     Câu 24: C     Câu 25: C", "Câu 26: A     Câu 27: B     Câu 28: D     Câu 29: B     Câu 30: A", "Câu 31: B     Câu 32: B     Câu 33: C     Câu 34: A     Câu 35: B", "Câu 36: A     Câu 37: C     Câu 38: D     Câu 39: A     Câu 40: C", "2. Đáp án trắc nghiệm đúng/sai", "Câu 1: a) Đ   b) S   c) Đ   d) S", "Câu 2: a) Đ   b) Đ   c) Đ   d) S", "Câu 3: a) Đ   b) Đ   c) S   d) Đ", "Câu 4: a) Đ   b) Đ   c) Đ   d) S", "Câu 5: a) Đ   b) S   c) Đ   d) Đ", "Câu 6: a) Đ   b) Đ   c) S   d) Đ", "Câu 7: a) Đ   b) S   c) Đ   d) S", "Câu 8: a) Đ   b) Đ   c) S   d) Đ", "Câu 9: a) Đ   b) Đ   c) S   d) Đ", "Câu 10: a) Đ   b) S   c) Đ   d) Đ", "Câu 11: a) Đ   b) Đ   c) S   d) Đ", "Câu 12: a) Đ   b) Đ   c) S   d) Đ", "Câu 13: a) Đ   b) Đ   c) Đ   d) S", "Câu 14: a) Đ   b) Đ   c) Đ   d) S", "Câu 15: a) Đ   b) Đ   c) S   d) Đ", "3. Gợi ý trả lời tự luận", "Câu 1. Nêu ví dụ phù hợp; giải thích mạng không dây thuận tiện vì thiết bị có thể di chuyển, không cần dây cáp nối trực tiếp.", "Câu 2. Chọn mạng không dây; giải thích thiết bị có thể di chuyển, truy cập mạng mà không cần dây cáp nối trực tiếp.", "Câu 3. Từ khóa ví dụ: “lợi ích của cây xanh”. Các bước: truy cập máy tìm kiếm (ví dụ www.google.com); nhập từ khóa vào ô tìm kiếm; nhấn Enter; xem và chọn nội dung phù hợp.", "Câu 4. Từ khóa ví dụ: “cách tiết kiệm điện trong gia đình”. Truy cập máy tìm kiếm; nhập từ khóa; nhấn Enter; xem và chọn kết quả phù hợp.", "Câu 5. Mạng không dây tiện dụng hơn; thiết bị có thể di chuyển mà không cần dây cáp nối trực tiếp.", "Câu 6. Từ khóa ví dụ: “dự báo thời tiết Đà Lạt ngày mai”. Truy cập máy tìm kiếm; nhập từ khóa; nhấn Enter; chọn nội dung phù hợp. Học sinh làm cách khác nếu đúng vẫn được chấp nhận."], "grading_confirmed": false, "review_notes": ["Không có biểu điểm chi tiết; không suy đoán điểm chính thức.", "Các cặp câu gần trùng: [(3, 15), (4, 16), (5, 17), (6, 18), (7, 19), (8, 20), (10, 22), (11, 23)]", "Nguồn đánh số phần III rồi V; giữ nguyên nội dung.", "Không có lời giải chi tiết khách quan; chỉ có đáp án."], "statistics": {"total": 61, "single_choice": 40, "true_false_group": 15, "essay": 6, "objective_units": 100}}</script><script>
-'use strict';const bank=JSON.parse(document.getElementById('bank').textContent), Q=bank.questions, byId=Object.fromEntries(Q.map(q=>[q.id,q])), app=document.getElementById('app'), key='tin6-61-hki-v3';let s=null,storageOK=true;const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+.analysisrow{margin:12px 0;display:grid;gap:6px}.analysisrow span{font-size:.9rem;color:#52647a}textarea{width:100%;min-height:80px} </style></head><body><header><div class="brand">▣ TIN HỌC 7 <small> / Học vui, thi tốt 3.0</small></div><div id="status" class="muted">● Học ngoại tuyến</div></header><main id="app"></main><footer>Kết nối tri thức với cuộc sống · Học kì I · 2026–2027<br>Dữ liệu lưu trên thiết bị này, không gửi lên máy chủ.</footer><script id="bank" type="application/json">{
+  "title": "Đề cương ôn tập Tin học 7 HKI – 61 câu",
+  "subject": "Tin học",
+  "grade": 7,
+  "school_year": "2026–2027",
+  "semester": 1,
+  "source_file": "ĐỀ CƯƠNG ÔN TẬP CHKI - TIN 7 MỚI.docx",
+  "scope": "Chủ đề 1–4",
+  "source_note": "Giữ nguyên đáp án nguồn; chưa có biểu điểm.",
+  "topics": [
+    {
+      "id": 1,
+      "name": "Máy tính và cộng đồng"
+    },
+    {
+      "id": 2,
+      "name": "Mạng xã hội"
+    },
+    {
+      "id": 3,
+      "name": "Văn hóa trong môi trường số"
+    },
+    {
+      "id": 4,
+      "name": "Bảng tính"
+    }
+  ],
+  "study_notes": [],
+  "assets": {
+    "bang2": {
+      "type": "table",
+      "instruction": "Bảng dữ liệu câu 2",
+      "rows": [
+        [
+          "",
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "1",
+          "Mặt hàng",
+          "Đơn giá (đồng)",
+          "Số lượng",
+          "Thành tiền (đồng)"
+        ],
+        [
+          "2",
+          "Bút bi",
+          "4 000",
+          "8",
+          ""
+        ],
+        [
+          "3",
+          "Vở ô li",
+          "9 000",
+          "6",
+          ""
+        ],
+        [
+          "4",
+          "Thước kẻ",
+          "5 000",
+          "7",
+          ""
+        ]
+      ]
+    },
+    "bang4": {
+      "type": "table",
+      "instruction": "Bảng dữ liệu câu 4",
+      "rows": [
+        [
+          "",
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "1",
+          "Mặt hàng",
+          "Đơn giá (đồng)",
+          "Số lượng",
+          "Thành tiền (đồng)"
+        ],
+        [
+          "2",
+          "Bút chì",
+          "3 000",
+          "10",
+          ""
+        ],
+        [
+          "3",
+          "Tập vở",
+          "8 000",
+          "5",
+          ""
+        ],
+        [
+          "4",
+          "Thước đo",
+          "6 000",
+          "4",
+          ""
+        ]
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "TIN7-HKI-I-01",
+      "section": "I",
+      "source_number": 1,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thiết bị nào dùng để đưa âm thanh vào máy tính?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loa"
+        },
+        {
+          "id": "B",
+          "text": "Micro"
+        },
+        {
+          "id": "C",
+          "text": "Máy in"
+        },
+        {
+          "id": "D",
+          "text": "Máy chiếu"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Micro"
+    },
+    {
+      "id": "TIN7-HKI-I-02",
+      "section": "I",
+      "source_number": 2,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thiết bị nào vừa có chức năng vào, vừa có chức năng ra?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bàn phím"
+        },
+        {
+          "id": "B",
+          "text": "Máy in"
+        },
+        {
+          "id": "C",
+          "text": "Màn hình cảm ứng"
+        },
+        {
+          "id": "D",
+          "text": "Máy chiếu"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Màn hình cảm ứng"
+    },
+    {
+      "id": "TIN7-HKI-I-03",
+      "section": "I",
+      "source_number": 3,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Phần mềm nào sau đây là hệ điều hành?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Windows"
+        },
+        {
+          "id": "B",
+          "text": "Microsoft Word"
+        },
+        {
+          "id": "C",
+          "text": "Microsoft Excel"
+        },
+        {
+          "id": "D",
+          "text": "PowerPoint"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Windows"
+    },
+    {
+      "id": "TIN7-HKI-I-04",
+      "section": "I",
+      "source_number": 4,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Khi sử dụng máy tính ở nơi công cộng, để bảo vệ tài khoản cá nhân, em nên làm gì?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đăng xuất tài khoản"
+        },
+        {
+          "id": "B",
+          "text": "Lưu mật khẩu"
+        },
+        {
+          "id": "C",
+          "text": "Chia sẻ mật khẩu"
+        },
+        {
+          "id": "D",
+          "text": "Giữ tài khoản đăng nhập"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Đăng xuất tài khoản"
+    },
+    {
+      "id": "TIN7-HKI-I-05",
+      "section": "I",
+      "source_number": 5,
+      "topic_id": 2,
+      "topic": "Mạng xã hội",
+      "content": "Mạng xã hội giúp người dùng:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lí phần cứng"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối, chia sẻ"
+        },
+        {
+          "id": "C",
+          "text": "Sao lưu dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Điều khiển máy tính"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Kết nối, chia sẻ"
+    },
+    {
+      "id": "TIN7-HKI-I-06",
+      "section": "I",
+      "source_number": 6,
+      "topic_id": 2,
+      "topic": "Mạng xã hội",
+      "content": "Hoạt động nào sử dụng mạng xã hội?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gửi thư điện tử"
+        },
+        {
+          "id": "B",
+          "text": "Lưu tệp vào USB"
+        },
+        {
+          "id": "C",
+          "text": "Đăng bài chia sẻ"
+        },
+        {
+          "id": "D",
+          "text": "Tính toán trên bảng tính"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Đăng bài chia sẻ"
+    },
+    {
+      "id": "TIN7-HKI-I-07",
+      "section": "I",
+      "source_number": 7,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Cách phòng tránh nghiện Internet là:",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chơi trò chơi trực tuyến kéo dài"
+        },
+        {
+          "id": "B",
+          "text": "Thức khuya truy cập mạng"
+        },
+        {
+          "id": "C",
+          "text": "Bỏ hoạt động thể thao"
+        },
+        {
+          "id": "D",
+          "text": "Lập thời gian biểu hợp lý giữa học tập, giải trí và nghỉ ngơi"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đáp án theo tài liệu: D. Lập thời gian biểu hợp lý giữa học tập, giải trí và nghỉ ngơi"
+    },
+    {
+      "id": "TIN7-HKI-I-08",
+      "section": "I",
+      "source_number": 8,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Phần mềm nào sau đây là phần mềm bảng tính?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Trùng nguyên văn câu I-08 và I-20; giữ theo nguồn"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Microsoft Excel"
+        },
+        {
+          "id": "B",
+          "text": "Microsoft Word"
+        },
+        {
+          "id": "C",
+          "text": "Microsoft PowerPoint"
+        },
+        {
+          "id": "D",
+          "text": "Paint"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Microsoft Excel"
+    },
+    {
+      "id": "TIN7-HKI-I-09",
+      "section": "I",
+      "source_number": 9,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Vùng B2:D4 có bao nhiêu ô?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 ô"
+        },
+        {
+          "id": "B",
+          "text": "8 ô"
+        },
+        {
+          "id": "C",
+          "text": "9 ô"
+        },
+        {
+          "id": "D",
+          "text": "12 ô"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. 9 ô"
+    },
+    {
+      "id": "TIN7-HKI-I-10",
+      "section": "I",
+      "source_number": 10,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Cách nhập hàm SUM đúng là:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "SUM(A1:A5)"
+        },
+        {
+          "id": "B",
+          "text": "=SUM(A1:A5)"
+        },
+        {
+          "id": "C",
+          "text": "SUM=A1:A5"
+        },
+        {
+          "id": "D",
+          "text": "=A1:A5(SUM)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. =SUM(A1:A5)"
+    },
+    {
+      "id": "TIN7-HKI-I-11",
+      "section": "I",
+      "source_number": 11,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Hàm SUM dùng để:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tìm lớn nhất"
+        },
+        {
+          "id": "B",
+          "text": "Đếm số"
+        },
+        {
+          "id": "C",
+          "text": "Tính trung bình"
+        },
+        {
+          "id": "D",
+          "text": "Tính tổng"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đáp án theo tài liệu: D. Tính tổng"
+    },
+    {
+      "id": "TIN7-HKI-I-12",
+      "section": "I",
+      "source_number": 12,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Cho A1=5, A2=8, A3=12. Kết quả =MAX(A1:A3) là:",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. 12"
+    },
+    {
+      "id": "TIN7-HKI-I-13",
+      "section": "I",
+      "source_number": 13,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thiết bị nào sau đây dùng để đưa thông tin từ máy tính ra ngoài dưới dạng âm thanh?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Máy quét"
+        },
+        {
+          "id": "B",
+          "text": "Bàn phím"
+        },
+        {
+          "id": "C",
+          "text": "Micro"
+        },
+        {
+          "id": "D",
+          "text": "Loa"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đáp án theo tài liệu: D. Loa"
+    },
+    {
+      "id": "TIN7-HKI-I-14",
+      "section": "I",
+      "source_number": 14,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thiết bị nào sau đây thuộc nhóm thiết bị vào của máy tính?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Máy chiếu"
+        },
+        {
+          "id": "B",
+          "text": "Máy quét"
+        },
+        {
+          "id": "C",
+          "text": "Loa"
+        },
+        {
+          "id": "D",
+          "text": "Màn hình"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Máy quét"
+    },
+    {
+      "id": "TIN7-HKI-I-15",
+      "section": "I",
+      "source_number": 15,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Phần mềm nào sau đây là hệ điều hành?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Microsoft Excel"
+        },
+        {
+          "id": "B",
+          "text": "Microsoft Word"
+        },
+        {
+          "id": "C",
+          "text": "Windows"
+        },
+        {
+          "id": "D",
+          "text": "Microsoft PowerPoint"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Windows"
+    },
+    {
+      "id": "TIN7-HKI-I-16",
+      "section": "I",
+      "source_number": 16,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Sau khi sử dụng máy tính ở thư viện, để bảo vệ tài khoản cá nhân, em nên thực hiện việc nào?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đăng xuất tài khoản trước khi rời máy"
+        },
+        {
+          "id": "B",
+          "text": "Lưu mật khẩu để lần sau sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Để tài khoản đăng nhập cho người khác dùng"
+        },
+        {
+          "id": "D",
+          "text": "Chia sẻ mật khẩu với bạn cùng lớp"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Đăng xuất tài khoản trước khi rời máy"
+    },
+    {
+      "id": "TIN7-HKI-I-17",
+      "section": "I",
+      "source_number": 17,
+      "topic_id": 2,
+      "topic": "Mạng xã hội",
+      "content": "Chức năng cơ bản của mạng xã hội là gì?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Điều khiển các thiết bị phần cứng"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối, giao lưu và chia sẻ thông tin"
+        },
+        {
+          "id": "C",
+          "text": "Tự động sửa chữa máy tính"
+        },
+        {
+          "id": "D",
+          "text": "Sao lưu toàn bộ dữ liệu trong máy tính"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Kết nối, giao lưu và chia sẻ thông tin"
+    },
+    {
+      "id": "TIN7-HKI-I-18",
+      "section": "I",
+      "source_number": 18,
+      "topic_id": 2,
+      "topic": "Mạng xã hội",
+      "content": "Hoạt động nào sau đây thể hiện việc sử dụng mạng xã hội?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Soạn thảo văn bản trên máy tính"
+        },
+        {
+          "id": "B",
+          "text": "Sao chép tệp vào USB"
+        },
+        {
+          "id": "C",
+          "text": "Tính tổng các số trên bảng tính"
+        },
+        {
+          "id": "D",
+          "text": "Đăng ảnh và chia sẻ nội dung với bạn bè trên mạng xã hội"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đáp án theo tài liệu: D. Đăng ảnh và chia sẻ nội dung với bạn bè trên mạng xã hội"
+    },
+    {
+      "id": "TIN7-HKI-I-19",
+      "section": "I",
+      "source_number": 19,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Việc làm nào sau đây giúp phòng tránh nguy cơ nghiện Internet?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Truy cập Internet bất cứ khi nào rảnh"
+        },
+        {
+          "id": "B",
+          "text": "Thức khuya để chơi trò chơi trực tuyến"
+        },
+        {
+          "id": "C",
+          "text": "Lập thời gian biểu hợp lí giữa học tập, giải trí và nghỉ ngơi"
+        },
+        {
+          "id": "D",
+          "text": "Hạn chế tham gia các hoạt động thể thao để có thêm thời gian lên mạng"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Lập thời gian biểu hợp lí giữa học tập, giải trí và nghỉ ngơi"
+    },
+    {
+      "id": "TIN7-HKI-I-20",
+      "section": "I",
+      "source_number": 20,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Phần mềm nào sau đây là phần mềm bảng tính?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Trùng nguyên văn câu I-08 và I-20; giữ theo nguồn"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Microsoft Excel"
+        },
+        {
+          "id": "B",
+          "text": "Microsoft Word"
+        },
+        {
+          "id": "C",
+          "text": "Microsoft PowerPoint"
+        },
+        {
+          "id": "D",
+          "text": "Paint"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Microsoft Excel"
+    },
+    {
+      "id": "TIN7-HKI-I-21",
+      "section": "I",
+      "source_number": 21,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Vùng dữ liệu C3:E5 có bao nhiêu ô tính?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 ô"
+        },
+        {
+          "id": "B",
+          "text": "8 ô"
+        },
+        {
+          "id": "C",
+          "text": "12 ô"
+        },
+        {
+          "id": "D",
+          "text": "9 ô"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đáp án theo tài liệu: D. 9 ô"
+    },
+    {
+      "id": "TIN7-HKI-I-22",
+      "section": "I",
+      "source_number": 22,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Công thức nào sau đây nhập hàm SUM đúng cú pháp?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "SUM=B2:B6"
+        },
+        {
+          "id": "B",
+          "text": "=SUM(B2:B6)"
+        },
+        {
+          "id": "C",
+          "text": "SUM(B2:B6)="
+        },
+        {
+          "id": "D",
+          "text": "=B2:B6(SUM)"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. =SUM(B2:B6)"
+    },
+    {
+      "id": "TIN7-HKI-I-23",
+      "section": "I",
+      "source_number": 23,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Hàm MAX trong phần mềm bảng tính có chức năng gì?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tìm giá trị lớn nhất"
+        },
+        {
+          "id": "B",
+          "text": "Tìm giá trị nhỏ nhất"
+        },
+        {
+          "id": "C",
+          "text": "Tính tổng các giá trị"
+        },
+        {
+          "id": "D",
+          "text": "Tính trung bình cộng"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Tìm giá trị lớn nhất"
+    },
+    {
+      "id": "TIN7-HKI-I-24",
+      "section": "I",
+      "source_number": 24,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Cho biết B1=4, B2=9, B3=6. Kết quả của công thức =MIN(B1:B3) là:",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. 4"
+    },
+    {
+      "id": "TIN7-HKI-I-25",
+      "section": "I",
+      "source_number": 25,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thiết bị nào sau đây là thiết bị vào của máy tính?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loa"
+        },
+        {
+          "id": "B",
+          "text": "Máy in"
+        },
+        {
+          "id": "C",
+          "text": "Bàn phím"
+        },
+        {
+          "id": "D",
+          "text": "Máy chiếu"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Bàn phím"
+    },
+    {
+      "id": "TIN7-HKI-I-26",
+      "section": "I",
+      "source_number": 26,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thiết bị nào sau đây là thiết bị ra của máy tính?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Micro"
+        },
+        {
+          "id": "B",
+          "text": "Máy quét"
+        },
+        {
+          "id": "C",
+          "text": "Chuột"
+        },
+        {
+          "id": "D",
+          "text": "Loa"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đáp án theo tài liệu: D. Loa"
+    },
+    {
+      "id": "TIN7-HKI-I-27",
+      "section": "I",
+      "source_number": 27,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Phần mềm nào sau đây là phần mềm ứng dụng?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Windows"
+        },
+        {
+          "id": "B",
+          "text": "Linux"
+        },
+        {
+          "id": "C",
+          "text": "Microsoft Word"
+        },
+        {
+          "id": "D",
+          "text": "Android"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Microsoft Word"
+    },
+    {
+      "id": "TIN7-HKI-I-28",
+      "section": "I",
+      "source_number": 28,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Thao tác nào dùng để tạo một bản sao của tệp ở vị trí khác?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đổi tên"
+        },
+        {
+          "id": "B",
+          "text": "Sao chép"
+        },
+        {
+          "id": "C",
+          "text": "Xóa"
+        },
+        {
+          "id": "D",
+          "text": "Đóng tệp"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Sao chép"
+    },
+    {
+      "id": "TIN7-HKI-I-29",
+      "section": "I",
+      "source_number": 29,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Để đổi tên một thư mục, em sử dụng thao tác nào?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rename/Đổi tên"
+        },
+        {
+          "id": "B",
+          "text": "Delete/Xóa"
+        },
+        {
+          "id": "C",
+          "text": "Copy/Sao chép"
+        },
+        {
+          "id": "D",
+          "text": "Paste/Dán"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Rename/Đổi tên"
+    },
+    {
+      "id": "TIN7-HKI-I-30",
+      "section": "I",
+      "source_number": 30,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Mật khẩu nào sau đây an toàn hơn?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "123456"
+        },
+        {
+          "id": "B",
+          "text": "ngày sinh của em"
+        },
+        {
+          "id": "C",
+          "text": "Ab#29mQ7"
+        },
+        {
+          "id": "D",
+          "text": "abcdef"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Ab#29mQ7"
+    },
+    {
+      "id": "TIN7-HKI-I-31",
+      "section": "I",
+      "source_number": 31,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Khi nhận được đường liên kết lạ yêu cầu nhập mật khẩu, em nên làm gì?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhập ngay mật khẩu"
+        },
+        {
+          "id": "B",
+          "text": "Chuyển cho nhiều bạn"
+        },
+        {
+          "id": "C",
+          "text": "Không truy cập và báo người lớn/thầy cô"
+        },
+        {
+          "id": "D",
+          "text": "Tắt phần mềm diệt virus"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Không truy cập và báo người lớn/thầy cô"
+    },
+    {
+      "id": "TIN7-HKI-I-32",
+      "section": "I",
+      "source_number": 32,
+      "topic_id": 2,
+      "topic": "Mạng xã hội",
+      "content": "Ví dụ nào sau đây là mạng xã hội?",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Microsoft Excel"
+        },
+        {
+          "id": "B",
+          "text": "Facebook"
+        },
+        {
+          "id": "C",
+          "text": "Paint"
+        },
+        {
+          "id": "D",
+          "text": "Calculator"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Facebook"
+    },
+    {
+      "id": "TIN7-HKI-I-33",
+      "section": "I",
+      "source_number": 33,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Hành vi nào thể hiện sử dụng mạng xã hội đúng cách?",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đăng thông tin chưa kiểm chứng"
+        },
+        {
+          "id": "B",
+          "text": "Dùng lời lẽ xúc phạm"
+        },
+        {
+          "id": "C",
+          "text": "Tôn trọng người khác và kiểm tra thông tin trước khi chia sẻ"
+        },
+        {
+          "id": "D",
+          "text": "Công khai mật khẩu"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Tôn trọng người khác và kiểm tra thông tin trước khi chia sẻ"
+    },
+    {
+      "id": "TIN7-HKI-I-34",
+      "section": "I",
+      "source_number": 34,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Khi gặp nội dung xấu trên Internet, em nên:",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiếp tục xem và chia sẻ"
+        },
+        {
+          "id": "B",
+          "text": "Đóng trang và báo bố mẹ hoặc thầy cô"
+        },
+        {
+          "id": "C",
+          "text": "Bình luận cổ vũ"
+        },
+        {
+          "id": "D",
+          "text": "Tải nội dung về"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Đóng trang và báo bố mẹ hoặc thầy cô"
+    },
+    {
+      "id": "TIN7-HKI-I-35",
+      "section": "I",
+      "source_number": 35,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Trong trang tính, các cột thường được kí hiệu bằng:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chữ cái A, B, C, ..."
+        },
+        {
+          "id": "B",
+          "text": "Số 1, 2, 3, ..."
+        },
+        {
+          "id": "C",
+          "text": "Kí hiệu @, #"
+        },
+        {
+          "id": "D",
+          "text": "Tên người dùng"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Chữ cái A, B, C, ..."
+    },
+    {
+      "id": "TIN7-HKI-I-36",
+      "section": "I",
+      "source_number": 36,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Trong trang tính, địa chỉ ô B3 được tạo bởi:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên hàng B và tên cột 3"
+        },
+        {
+          "id": "B",
+          "text": "Tên cột B và tên hàng 3"
+        },
+        {
+          "id": "C",
+          "text": "Tên trang tính và tên tệp"
+        },
+        {
+          "id": "D",
+          "text": "Tên ô và tên vùng"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Tên cột B và tên hàng 3"
+    },
+    {
+      "id": "TIN7-HKI-I-37",
+      "section": "I",
+      "source_number": 37,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Muốn chọn một hàng trong trang tính, em nháy chuột vào:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên cột"
+        },
+        {
+          "id": "B",
+          "text": "Tên hàng"
+        },
+        {
+          "id": "C",
+          "text": "Thanh công thức"
+        },
+        {
+          "id": "D",
+          "text": "Hộp tên"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Tên hàng"
+    },
+    {
+      "id": "TIN7-HKI-I-38",
+      "section": "I",
+      "source_number": 38,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Dữ liệu dạng số thường được tự động căn:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trái"
+        },
+        {
+          "id": "B",
+          "text": "Giữa"
+        },
+        {
+          "id": "C",
+          "text": "Phải"
+        },
+        {
+          "id": "D",
+          "text": "Trên"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Đáp án theo tài liệu: C. Phải"
+    },
+    {
+      "id": "TIN7-HKI-I-39",
+      "section": "I",
+      "source_number": 39,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Hàm AVERAGE dùng để:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính tổng"
+        },
+        {
+          "id": "B",
+          "text": "Tính trung bình cộng"
+        },
+        {
+          "id": "C",
+          "text": "Tìm giá trị lớn nhất"
+        },
+        {
+          "id": "D",
+          "text": "Đếm ô chứa số"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án theo tài liệu: B. Tính trung bình cộng"
+    },
+    {
+      "id": "TIN7-HKI-I-40",
+      "section": "I",
+      "source_number": 40,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Hàm COUNT dùng để:",
+      "level": "nhận biết",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "single_choice",
+      "grading_mode": "automatic",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đếm các ô chứa số"
+        },
+        {
+          "id": "B",
+          "text": "Tính tổng"
+        },
+        {
+          "id": "C",
+          "text": "Tìm giá trị nhỏ nhất"
+        },
+        {
+          "id": "D",
+          "text": "Tính trung bình"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đáp án theo tài liệu: A. Đếm các ô chứa số"
+    },
+    {
+      "id": "TIN7-HKI-II-01",
+      "section": "II",
+      "source_number": 1,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Nam lưu bài tập học tập trong máy tính. Để tránh mất dữ liệu và bảo vệ các tệp đã lưu, Nam thực hiện một số việc sau:",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tệp chương trình cũng là một loại tệp được lưu trữ trong máy tính.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Sao lưu dữ liệu giúp tạo bản sao để có thể khôi phục khi cần.",
+          "answer": true
+        },
+        {
+          "id": "c",
+          "text": "Mật khẩu mạnh nên ngắn và chỉ gồm chữ số để dễ nhớ.",
+          "answer": false
+        },
+        {
+          "id": "d",
+          "text": "Phần mềm chống virus có thể hỗ trợ phát hiện và diệt virus.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-02",
+      "section": "II",
+      "source_number": 2,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Lan thường truy cập Internet để học tập và giải trí. Gần đây, Lan dành quá nhiều thời gian trên mạng, ảnh hưởng đến việc học và sinh hoạt. Lan đang tìm cách điều chỉnh thói quen sử dụng Internet.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dành quá nhiều thời gian truy cập Internet đến mức ảnh hưởng đến học tập và sinh hoạt là dấu hiệu cảnh báo nguy cơ nghiện Internet.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Khi giao tiếp trên mạng, có thể dùng lời lẽ tùy ý mà không cần quan tâm đến người khác.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Khi khó tự kiểm soát thời gian truy cập Internet, Lan nên chia sẻ với bố mẹ hoặc thầy cô.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Khi phát hiện trang web có nội dung xấu, Lan nên đóng trang web và thông báo cho bố mẹ hoặc thầy cô.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-03",
+      "section": "II",
+      "source_number": 3,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Khi mở phần mềm bảng tính, Minh quan sát trang tính có các cột được kí hiệu bằng chữ cái và các hàng được kí hiệu bằng số. Minh chọn ô B2 và vùng dữ liệu B2:D4 để thực hành.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàng trong trang tính được kí hiệu bằng các chữ A, B, C, ...",
+          "answer": false
+        },
+        {
+          "id": "b",
+          "text": "Địa chỉ ô được tạo bởi tên cột ghép với tên hàng.",
+          "answer": true
+        },
+        {
+          "id": "c",
+          "text": "Địa chỉ vùng B2:D4 được viết bằng địa chỉ ô góc trên bên trái (B2) và ô góc dưới bên phải (D4), ngăn cách bởi dấu hai chấm.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Muốn chọn một cột, Minh nháy chuột vào tên hàng.",
+          "answer": false
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Sai, b) Đúng, c) Đúng, d) Sai"
+    },
+    {
+      "id": "TIN7-HKI-II-04",
+      "section": "II",
+      "source_number": 4,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Hoa nhập dữ liệu vào một trang tính để lập danh sách lớp. Hoa cần nhập tên học sinh, điểm số và chỉnh sửa nội dung khi phát hiện có sai sót.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dữ liệu dạng văn bản thường được căn trái trong ô tính.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Dữ liệu dạng số thường được căn trái trong ô tính.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Có thể chọn ô, nhập dữ liệu rồi nhấn phím Enter.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Có thể nháy đúp chuột vào ô để chỉnh sửa nội dung.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-05",
+      "section": "II",
+      "source_number": 5,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Bình lưu trữ các tài liệu học tập và hình ảnh trong máy tính. Để quản lí và bảo vệ dữ liệu, Bình tìm hiểu một số biện pháp sau:",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Một thư mục có thể chứa các tệp và thư mục con.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Sao lưu dữ liệu giúp tạo bản dự phòng để khôi phục khi cần thiết.",
+          "answer": true
+        },
+        {
+          "id": "c",
+          "text": "Xóa tệp vào thùng rác đồng nghĩa với việc dữ liệu bị xóa vĩnh viễn ngay lập tức.",
+          "answer": false
+        },
+        {
+          "id": "d",
+          "text": "Phần mềm chống virus có thể hỗ trợ phát hiện và diệt virus trên máy tính.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-06",
+      "section": "II",
+      "source_number": 6,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Mai thường sử dụng Internet để học tập và giải trí. Khi tham gia giao tiếp trên mạng, Mai cần chú ý cách ứng xử và lựa chọn thông tin phù hợp.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khi giao tiếp trên mạng, cần sử dụng ngôn ngữ lịch sự và tôn trọng người khác.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Có thể đăng tải thông tin sai sự thật lên mạng nếu chỉ nhằm mục đích giải trí.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Khi gặp trang web có nội dung xấu, nên đóng trang web và thông báo cho bố mẹ hoặc thầy cô.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Sử dụng Internet liên tục trong thời gian dài mà không cần nghỉ ngơi là thói quen tốt.",
+          "answer": false
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "TIN7-HKI-II-07",
+      "section": "II",
+      "source_number": 7,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Khi sử dụng phần mềm bảng tính, Hùng quan sát trang tính và chọn vùng dữ liệu C2:E4 để thực hành.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Các cột trong trang tính được kí hiệu bằng các chữ số 1, 2, 3, ...",
+          "answer": false
+        },
+        {
+          "id": "b",
+          "text": "Địa chỉ ô được tạo bởi tên cột ghép với tên hàng.",
+          "answer": true
+        },
+        {
+          "id": "c",
+          "text": "Vùng C2:E4 gồm 9 ô tính.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Muốn chọn một cột, Hùng nháy chuột vào tên hàng của cột đó.",
+          "answer": false
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Sai, b) Đúng, c) Đúng, d) Sai"
+    },
+    {
+      "id": "TIN7-HKI-II-08",
+      "section": "II",
+      "source_number": 8,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "An nhập họ tên và điểm số của các bạn trong lớp vào trang tính. An cần biết cách nhập và chỉnh sửa dữ liệu.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dữ liệu dạng văn bản thường được tự động căn trái trong ô tính.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Dữ liệu dạng số thường được tự động căn trái trong ô tính.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Có thể nháy đúp chuột vào ô tính để chỉnh sửa nội dung trong ô.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Có thể chọn một ô rồi kéo chuột đến ô cuối cùng để chọn một vùng dữ liệu.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-09",
+      "section": "II",
+      "source_number": 9,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Minh sắp xếp tài liệu học tập trong máy tính theo từng môn học.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Một thư mục có thể chứa nhiều tệp và thư mục con.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Sao chép tệp và di chuyển tệp luôn là cùng một thao tác.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Đổi tên tệp làm thay đổi tên tệp nhưng không nhất thiết làm thay đổi nội dung.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Có thể đặt tên thư mục để dễ nhận biết nội dung lưu trữ.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-10",
+      "section": "II",
+      "source_number": 10,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Trong giờ học, học sinh tìm hiểu thiết bị vào và thiết bị ra của máy tính.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Micro là thiết bị vào dùng để thu âm thanh.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Loa là thiết bị vào của máy tính.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Màn hình cảm ứng có thể vừa nhận thông tin vào vừa hiển thị thông tin ra.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Máy in thường dùng để đưa thông tin từ máy tính ra giấy.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-11",
+      "section": "II",
+      "source_number": 11,
+      "topic_id": 2,
+      "topic": "Mạng xã hội",
+      "content": "Nhóm của Hoa trao đổi bài tập trên mạng xã hội.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mạng xã hội hỗ trợ kết nối và chia sẻ thông tin giữa người dùng.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Mọi thông tin đọc được trên mạng xã hội đều chính xác.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Cần tôn trọng người khác khi bình luận và trao đổi trên mạng.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Không nên công khai mật khẩu tài khoản trên mạng xã hội.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-12",
+      "section": "II",
+      "source_number": 12,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Tuấn lập bảng tính theo dõi điểm kiểm tra của tổ.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Địa chỉ ô gồm tên cột ghép với tên hàng.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Vùng A1:B3 có 6 ô tính.",
+          "answer": true
+        },
+        {
+          "id": "c",
+          "text": "Muốn chọn một cột, nháy chuột vào tên hàng.",
+          "answer": false
+        },
+        {
+          "id": "d",
+          "text": "Có thể nhập dữ liệu vào ô đang được chọn rồi nhấn Enter.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-13",
+      "section": "II",
+      "source_number": 13,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Học sinh tìm hiểu cách nhập công thức trong phần mềm bảng tính.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Công thức trong bảng tính thường bắt đầu bằng dấu bằng (=).",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Phép nhân trong công thức bảng tính được kí hiệu bằng dấu x.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Công thức =A1+B1 thực hiện phép cộng giá trị trong hai ô A1 và B1.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Khi sao chép công thức có địa chỉ tương đối xuống dòng dưới, địa chỉ ô thường tự điều chỉnh theo vị trí mới.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-14",
+      "section": "II",
+      "source_number": 14,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Cô giáo hướng dẫn học sinh sử dụng các hàm trong phần mềm bảng tính.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm SUM dùng để tính tổng.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Hàm AVERAGE dùng để tính trung bình cộng.",
+          "answer": true
+        },
+        {
+          "id": "c",
+          "text": "Hàm MIN dùng để tìm giá trị lớn nhất.",
+          "answer": false
+        },
+        {
+          "id": "d",
+          "text": "Hàm COUNT dùng để đếm các ô chứa dữ liệu dạng số.",
+          "answer": true
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "TIN7-HKI-II-15",
+      "section": "II",
+      "source_number": 15,
+      "topic_id": 3,
+      "topic": "Văn hóa trong môi trường số",
+      "content": "Khi sử dụng Internet, học sinh cần xây dựng thói quen lành mạnh và an toàn.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "true_false_group",
+      "grading_mode": "automatic",
+      "answer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lập thời gian biểu hợp lí giúp cân bằng học tập, giải trí và nghỉ ngơi.",
+          "answer": true
+        },
+        {
+          "id": "b",
+          "text": "Thức khuya thường xuyên để chơi trò chơi trực tuyến là cách sử dụng Internet hợp lí.",
+          "answer": false
+        },
+        {
+          "id": "c",
+          "text": "Khi không tự kiểm soát được thời gian truy cập mạng, nên tìm sự hỗ trợ từ bố mẹ hoặc thầy cô.",
+          "answer": true
+        },
+        {
+          "id": "d",
+          "text": "Có thể chia sẻ thông tin cá nhân và mật khẩu cho người lạ nếu họ yêu cầu.",
+          "answer": false
+        }
+      ],
+      "explanation": "Đáp án theo tài liệu: a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "TIN7-HKI-III-01",
+      "section": "III",
+      "source_number": 1,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "(Trích Đề 1) Hãy viết các biểu thức sau thành công thức trong phần mềm bảng tính:\na) 8 + 6 × 3\nb) (45 − 15) : 5\nc) 7² + 9\nd) (18 + 12) × 4",
+      "level": "vận dụng",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Chưa có phân điểm tự luận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "essay",
+      "grading_mode": "manual",
+      "answer": "a) =8+6*3; b) =(45-15)/5; c) =7^2+9; d) =(18+12)*4.",
+      "explanation": "a) =8+6*3; b) =(45-15)/5; c) =7^2+9; d) =(18+12)*4."
+    },
+    {
+      "id": "TIN7-HKI-III-02",
+      "section": "III",
+      "source_number": 2,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "(Trích Đề 1) Một cửa hàng bán đồ dùng học tập và ghi lại số liệu trong bảng tính sau:\na) Viết công thức tính thành tiền cho mặt hàng Bút bi tại ô D2.\nb) Khi sao chép công thức ở ô D2 xuống ô D3, công thức tại ô D3 sẽ là gì?\nc) Nêu các bước nhập công thức vào ô D2.",
+      "level": "vận dụng",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Chưa có phân điểm tự luận"
+      ],
+      "supplementary": false,
+      "assets": [
+        "bang2"
+      ],
+      "type": "essay",
+      "grading_mode": "manual",
+      "answer": "a) Ô D2: =B2*C2. b) Ô D3: =B3*C3. c) Chọn ô D2; nhập =B2*C2; nhấn Enter.",
+      "explanation": "a) Ô D2: =B2*C2. b) Ô D3: =B3*C3. c) Chọn ô D2; nhập =B2*C2; nhấn Enter."
+    },
+    {
+      "id": "TIN7-HKI-III-03",
+      "section": "III",
+      "source_number": 3,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "(Trích Đề 2) Hãy viết các biểu thức sau thành công thức trong phần mềm bảng tính:\na) 12 + 4 × 5\nb) (36 − 12) : 6\nc) 5² + 3\nd) (14 + 6) × 3",
+      "level": "vận dụng",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Chưa có phân điểm tự luận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "essay",
+      "grading_mode": "manual",
+      "answer": "a) =12+4*5; b) =(36-12)/6; c) =5^2+3; d) =(14+6)*3.",
+      "explanation": "a) =12+4*5; b) =(36-12)/6; c) =5^2+3; d) =(14+6)*3."
+    },
+    {
+      "id": "TIN7-HKI-III-04",
+      "section": "III",
+      "source_number": 4,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "(Trích Đề 2) Một cửa hàng bán đồ dùng học tập và ghi lại số liệu trong bảng tính sau:\na) Viết công thức tính thành tiền cho mặt hàng Bút chì tại ô D2.\nb) Khi sao chép công thức ở ô D2 xuống ô D3, công thức tại ô D3 sẽ là gì?\nc) Nêu các bước nhập công thức tính thành tiền vào ô D2.",
+      "level": "vận dụng",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Chưa có phân điểm tự luận"
+      ],
+      "supplementary": false,
+      "assets": [
+        "bang4"
+      ],
+      "type": "essay",
+      "grading_mode": "manual",
+      "answer": "a) Ô D2: =B2*C2. b) Ô D3: =B3*C3. c) Chọn ô D2; nhập =B2*C2; nhấn Enter.",
+      "explanation": "a) Ô D2: =B2*C2. b) Ô D3: =B3*C3. c) Chọn ô D2; nhập =B2*C2; nhấn Enter."
+    },
+    {
+      "id": "TIN7-HKI-III-05",
+      "section": "III",
+      "source_number": 5,
+      "topic_id": 4,
+      "topic": "Bảng tính",
+      "content": "Hãy nêu chức năng của các hàm SUM, AVERAGE, MAX, MIN và COUNT trong phần mềm bảng tính. Viết cú pháp minh họa cho mỗi hàm với vùng dữ liệu B2:B6.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Chưa có phân điểm tự luận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "essay",
+      "grading_mode": "manual",
+      "answer": "SUM: tính tổng, ví dụ =SUM(B2:B6). AVERAGE: tính trung bình cộng, =AVERAGE(B2:B6). MAX: tìm giá trị lớn nhất, =MAX(B2:B6). MIN: tìm giá trị nhỏ nhất, =MIN(B2:B6). COUNT: đếm ô chứa số, =COUNT(B2:B6).",
+      "explanation": "SUM: tính tổng, ví dụ =SUM(B2:B6). AVERAGE: tính trung bình cộng, =AVERAGE(B2:B6). MAX: tìm giá trị lớn nhất, =MAX(B2:B6). MIN: tìm giá trị nhỏ nhất, =MIN(B2:B6). COUNT: đếm ô chứa số, =COUNT(B2:B6)."
+    },
+    {
+      "id": "TIN7-HKI-III-06",
+      "section": "III",
+      "source_number": 6,
+      "topic_id": 1,
+      "topic": "Máy tính và cộng đồng",
+      "content": "Em hãy trình bày các thao tác cơ bản để quản lí tệp và thư mục trong máy tính (tạo thư mục, sao chép, di chuyển, đổi tên và xóa). Nêu ít nhất hai biện pháp bảo vệ tài khoản và dữ liệu cá nhân.",
+      "level": "thông hiểu",
+      "points": null,
+      "review_flags": [
+        "Chưa có biểu điểm gốc",
+        "Chủ đề và mức độ đề xuất, cần xác nhận",
+        "Chưa có phân điểm tự luận"
+      ],
+      "supplementary": false,
+      "assets": [],
+      "type": "essay",
+      "grading_mode": "manual",
+      "answer": "Tạo thư mục mới; chọn tệp/thư mục và dùng Sao chép/Dán để tạo bản sao; dùng Cắt/Dán để di chuyển; dùng Đổi tên để thay tên; chọn Xóa để đưa vào thùng rác. Bảo vệ tài khoản/dữ liệu: đặt mật khẩu mạnh, không chia sẻ mật khẩu, đăng xuất khi dùng máy công cộng, sao lưu dữ liệu, dùng phần mềm chống virus.",
+      "explanation": "Tạo thư mục mới; chọn tệp/thư mục và dùng Sao chép/Dán để tạo bản sao; dùng Cắt/Dán để di chuyển; dùng Đổi tên để thay tên; chọn Xóa để đưa vào thùng rác. Bảo vệ tài khoản/dữ liệu: đặt mật khẩu mạnh, không chia sẻ mật khẩu, đăng xuất khi dùng máy công cộng, sao lưu dữ liệu, dùng phần mềm chống virus."
+    }
+  ],
+  "source_answer_text": [
+    "V. ĐÁP ÁN VÀ HƯỚNG DẪN TỰ KIỂM TRA",
+    "1. Đáp án trắc nghiệm nhiều lựa chọn",
+    "2. Đáp án trắc nghiệm Đúng/Sai",
+    "3. Gợi ý đáp án tự luận",
+    "Câu 1 (Đề 1)",
+    "a) =8+6*3; b) =(45-15)/5; c) =7^2+9; d) =(18+12)*4.",
+    "Câu 2 (Đề 1)",
+    "a) Ô D2: =B2*C2. b) Ô D3: =B3*C3. c) Chọn ô D2; nhập =B2*C2; nhấn Enter.",
+    "Câu 3 (Đề 2)",
+    "a) =12+4*5; b) =(36-12)/6; c) =5^2+3; d) =(14+6)*3.",
+    "Câu 4 (Đề 2)",
+    "a) Ô D2: =B2*C2. b) Ô D3: =B3*C3. c) Chọn ô D2; nhập =B2*C2; nhấn Enter.",
+    "Câu 5",
+    "SUM: tính tổng, ví dụ =SUM(B2:B6). AVERAGE: tính trung bình cộng, =AVERAGE(B2:B6). MAX: tìm giá trị lớn nhất, =MAX(B2:B6). MIN: tìm giá trị nhỏ nhất, =MIN(B2:B6). COUNT: đếm ô chứa số, =COUNT(B2:B6).",
+    "Câu 6",
+    "Tạo thư mục mới; chọn tệp/thư mục và dùng Sao chép/Dán để tạo bản sao; dùng Cắt/Dán để di chuyển; dùng Đổi tên để thay tên; chọn Xóa để đưa vào thùng rác. Bảo vệ tài khoản/dữ liệu: đặt mật khẩu mạnh, không chia sẻ mật khẩu, đăng xuất khi dùng máy công cộng, sao lưu dữ liệu, dùng phần mềm chống virus.",
+    "Lưu ý: Đáp án của các câu trích từ Đề 1 và Đề 2 được giữ theo hướng dẫn chấm của từng đề. Với câu tự luận, học sinh có cách trình bày khác nhưng đúng bản chất và kết quả chính xác vẫn được ghi nhận.",
+    "Tài liệu được tổng hợp từ: Đề 1 Tin học 7; Đề 2 Tin học 7; Hướng dẫn ôn tập kiểm tra cuối học kì I môn Tin học 7 năm học 2026–2027."
+  ],
+  "grading_confirmed": false,
+  "review_notes": [
+    "Câu I-08 và I-20 trùng nguyên văn; I-03 và I-15 cùng nội dung, đảo phương án.",
+    "Bảng câu III-02 bỏ bốn hàng trống và chuẩn hóa ô gộp để hiển thị; dữ liệu giữ nguyên.",
+    "Chưa có biểu điểm hoặc ma trận mức độ."
+  ],
+  "statistics": {
+    "total": 61,
+    "single_choice": 40,
+    "true_false_group": 15,
+    "essay": 6,
+    "objective_units": 100
+  },
+  "source_answer_tables": [
+    [
+      [
+        "1. B",
+        "2. C",
+        "3. A",
+        "4. A",
+        "5. B",
+        "6. C",
+        "7. D",
+        "8. A"
+      ],
+      [
+        "9. C",
+        "10. B",
+        "11. D",
+        "12. A",
+        "13. D",
+        "14. B",
+        "15. C",
+        "16. A"
+      ],
+      [
+        "17. B",
+        "18. D",
+        "19. C",
+        "20. A",
+        "21. D",
+        "22. B",
+        "23. A",
+        "24. C"
+      ],
+      [
+        "25. C",
+        "26. D",
+        "27. C",
+        "28. B",
+        "29. A",
+        "30. C",
+        "31. C",
+        "32. B"
+      ],
+      [
+        "33. C",
+        "34. B",
+        "35. A",
+        "36. B",
+        "37. B",
+        "38. C",
+        "39. B",
+        "40. A"
+      ]
+    ],
+    [
+      [
+        "Câu",
+        "a)",
+        "b)",
+        "c)",
+        "d)"
+      ],
+      [
+        "1",
+        "Đúng",
+        "Đúng",
+        "Sai",
+        "Đúng"
+      ],
+      [
+        "2",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "3",
+        "Sai",
+        "Đúng",
+        "Đúng",
+        "Sai"
+      ],
+      [
+        "4",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "5",
+        "Đúng",
+        "Đúng",
+        "Sai",
+        "Đúng"
+      ],
+      [
+        "6",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Sai"
+      ],
+      [
+        "7",
+        "Sai",
+        "Đúng",
+        "Đúng",
+        "Sai"
+      ],
+      [
+        "8",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "9",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "10",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "11",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "12",
+        "Đúng",
+        "Đúng",
+        "Sai",
+        "Đúng"
+      ],
+      [
+        "13",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Đúng"
+      ],
+      [
+        "14",
+        "Đúng",
+        "Đúng",
+        "Sai",
+        "Đúng"
+      ],
+      [
+        "15",
+        "Đúng",
+        "Sai",
+        "Đúng",
+        "Sai"
+      ]
+    ]
+  ]
+}</script><script>
+'use strict';const bank=JSON.parse(document.getElementById('bank').textContent), Q=bank.questions, byId=Object.fromEntries(Q.map(q=>[q.id,q])), app=document.getElementById('app'), key='tin7-61-hki-v3';let s=null,storageOK=true;const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(){try{localStorage.setItem(key,JSON.stringify(s));}catch(e){storageOK=false;} $('status').textContent=storageOK?'● Đã lưu trên thiết bị':'⚠ Không thể lưu tự động';}try{let t=JSON.parse(localStorage.getItem(key));if(t&&t.ids?.length&&t.ids.every(id=>byId[id])&&t.answers&&t.flags)s=t;}catch(e){storageOK=false;}
-const types={single_choice:'Chọn một đáp án',true_false_group:'Đúng / Sai',essay:'Tự luận',short_answer:'Trả lời ngắn'};const sets={all:'Toàn bộ Chủ đề 1–3 (61 câu)',full:'Toàn bộ ngân hàng (61 câu)',extra:'Nội dung bổ sung',mix:'Đề ngẫu nhiên (25 câu)',mc:'Trắc nghiệm lựa chọn (40 câu)',tf:'Đúng / Sai (15 câu)',essay:'Tự luận (6 câu)'};bank.topics.forEach(t=>sets['t'+t.id]='Chủ đề '+t.id+' – '+t.name);
-function home(){app.innerHTML=`<section class="hero"><small>KHÔNG GIAN HỌC TẬP • LỚP 6</small><h1>Học vui, thi tốt!</h1><p>Ôn tập Tin học cuối học kì I theo Chủ đề 1–3.</p><small>${Q.length} câu hỏi · 2 chế độ học</small></section><div class="layout"><section class="panel"><h2>Chuẩn bị làm bài</h2>${s?'<p><button class="wide" onclick="resume()">'+(s.finished?'Xem kết quả đã lưu':'Tiếp tục bài đang làm')+' – '+esc(s.name)+'</button></p>':''}<form id="setup"><label>Họ tên hoặc mã học sinh<input id="name" required maxlength="100" placeholder="Nhập tên hoặc mã của em"></label><p><label>Chọn đề<select id="set">${Object.entries(sets).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('')}</select></label></p><div class="fields"><label>Chế độ<select id="mode"><option value="practice">ÔN LUYỆN</option><option value="exam">THI THỬ</option></select></label><label>Thời gian thi (phút)<select id="minutes"><option>15</option><option>30</option><option selected>45</option><option>60</option><option>90</option></select></label></div><p class="muted">Ôn luyện không giới hạn thời gian. Thi thử tự nộp khi hết giờ.</p><button class="primary wide" type="submit">Bắt đầu làm bài →</button></form></section><aside class="panel"><h2>Hướng dẫn</h2><p>① Chọn đáp án hoặc nhập câu trả lời.</p><p>② Dùng danh sách câu để chuyển nhanh.</p><p>③ Đánh dấu ★ câu cần xem lại.</p><p>④ Nộp bài để xem kết quả.</p><hr><p><b>Ôn luyện:</b> xem phản hồi sau từng câu.</p><p><b>Thi thử:</b> chỉ xem đáp án sau khi nộp.</p><small>Chấm theo số đơn vị khách quan đúng; tự luận và trả lời ngắn đối chiếu đáp án mẫu, không tự gán điểm.</small></aside></div>`;$('setup').onsubmit=e=>{e.preventDefault();start()};}
+const types={single_choice:'Chọn một đáp án',true_false_group:'Đúng / Sai',essay:'Tự luận',short_answer:'Trả lời ngắn'};const sets={all:'Toàn bộ Chủ đề 1–4 (61 câu)',full:'Toàn bộ ngân hàng (61 câu)',extra:'Nội dung bổ sung',mix:'Đề ngẫu nhiên (25 câu)',mc:'Trắc nghiệm lựa chọn (40 câu)',tf:'Đúng / Sai (15 câu)',essay:'Tự luận (6 câu)'};bank.topics.forEach(t=>sets['t'+t.id]='Chủ đề '+t.id+' – '+t.name);
+function home(){app.innerHTML=`<section class="hero"><small>KHÔNG GIAN HỌC TẬP • LỚP 7</small><h1>Học vui, thi tốt!</h1><p>Ôn tập Tin học cuối học kì I theo Chủ đề 1–4.</p><small>${Q.length} câu hỏi · 2 chế độ học</small></section><div class="layout"><section class="panel"><h2>Chuẩn bị làm bài</h2>${s?'<p><button class="wide" onclick="resume()">'+(s.finished?'Xem kết quả đã lưu':'Tiếp tục bài đang làm')+' – '+esc(s.name)+'</button></p>':''}<form id="setup"><label>Họ tên hoặc mã học sinh<input id="name" required maxlength="100" placeholder="Nhập tên hoặc mã của em"></label><p><label>Chọn đề<select id="set">${Object.entries(sets).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('')}</select></label></p><div class="fields"><label>Chế độ<select id="mode"><option value="practice">ÔN LUYỆN</option><option value="exam">THI THỬ</option></select></label><label>Thời gian thi (phút)<select id="minutes"><option>15</option><option>30</option><option selected>45</option><option>60</option><option>90</option></select></label></div><p class="muted">Ôn luyện không giới hạn thời gian. Thi thử tự nộp khi hết giờ.</p><button class="primary wide" type="submit">Bắt đầu làm bài →</button></form></section><aside class="panel"><h2>Hướng dẫn</h2><p>① Chọn đáp án hoặc nhập câu trả lời.</p><p>② Dùng danh sách câu để chuyển nhanh.</p><p>③ Đánh dấu ★ câu cần xem lại.</p><p>④ Nộp bài để xem kết quả.</p><hr><p><b>Ôn luyện:</b> xem phản hồi sau từng câu.</p><p><b>Thi thử:</b> chỉ xem đáp án sau khi nộp.</p><small>Chấm theo số đơn vị khách quan đúng; tự luận và trả lời ngắn đối chiếu đáp án mẫu, không tự gán điểm.</small></aside></div>`;$('setup').onsubmit=e=>{e.preventDefault();start()};}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function start(){let name=$('name').value.trim();if(!name){$('name').focus();return}if(s&&!confirm('Bắt đầu bài mới sẽ thay thế bài đã lưu. Em có đồng ý không?'))return;let set=$('set').value,mode=$('mode').value,minutes=Number($('minutes').value),qs=Q.filter(q=>!q.supplementary);if(set==='full')qs=Q;else if(set==='extra')qs=Q.filter(q=>q.supplementary);else if(set==='mix')qs=[...shuffle(Q.filter(q=>q.section==='I')).slice(0,20),...shuffle(Q.filter(q=>q.section==='II')).slice(0,3),...shuffle(Q.filter(q=>q.section==='III')).slice(0,2)];else if(set==='mc')qs=Q.filter(q=>q.section==='I');else if(set==='tf')qs=Q.filter(q=>q.section==='II');else if(set==='essay')qs=Q.filter(q=>q.section==='III');else if(set.startsWith('t'))qs=Q.filter(q=>q.topic_id===Number(set.slice(1)));s={name,set,mode,minutes,ids:qs.map(q=>q.id),answers:{},flags:{},revealed:{},index:0,started:Date.now(),deadline:mode==='exam'?Date.now()+minutes*60000:null,finished:false};save();resume()}
 function resume(){if(s.finished)results();else if(expired())finish(true);else render()}
@@ -13,7 +2685,7 @@ function complete(q){let a=s.answers[q.id];return q.type==='true_false_group'?q.
 function partial(q){let a=s.answers[q.id];return q.type==='true_false_group'&&a&&Object.keys(a).length>0&&!complete(q)}
 function tally(){return s.ids.filter(id=>complete(byId[id])).length}
 function progress(){let n=tally();$('progressText').textContent=`Đã hoàn thành ${n}/${s.ids.length} câu`;$('bar').style.width=100*n/s.ids.length+'%';$('nav').innerHTML=s.ids.map((id,i)=>`<button aria-label="Câu ${i+1}${complete(byId[id])?', đã làm':''}${s.flags[id]?', đánh dấu':''}" class="${complete(byId[id])?'done':partial(byId[id])?'marked':''} ${i===s.index?'current':''} ${s.flags[id]?'flag':''}" onclick="go(${i})">${i+1}</button>`).join('')}
-function asset(q){return q.assets.map(id=>{let a=bank.assets[id];return `<div><small>${esc(a.instruction||'Sơ đồ hình cây')}</small><pre>${esc(a.text)}</pre></div>`}).join('')}
+function asset(q){return q.assets.map(id=>{let a=bank.assets[id];if(a.type==='table')return `<div style="overflow-x:auto"><small>${esc(a.instruction)}</small><table style="border-collapse:collapse;width:100%;margin:12px 0">${a.rows.map((r,i)=>`<tr>${r.map((c,j)=>`<${i===0||j===0?'th':'td'} style="border:1px solid #aab8c9;padding:8px;text-align:center">${esc(c)}</${i===0||j===0?'th':'td'}>`).join('')}</tr>`).join('')}</table></div>`;return `<div><small>${esc(a.instruction||'Sơ đồ hình cây')}</small><pre>${esc(a.text)}</pre></div>`}).join('')}
 function controls(q){let a=s.answers[q.id];if(q.type==='single_choice')return q.options.map(o=>`<label class="option"><input type="radio" name="choice" value="${o.id}" ${a===o.id?'checked':''} onchange="choose('${o.id}')"><span><b>${o.id}.</b> ${esc(o.text)}</span></label>`).join('');if(q.type==='true_false_group')return q.statements.map(t=>`<div class="tf"><b>${t.id})</b> ${esc(t.text)}<br>${[true,false].map(v=>`<label><input type="radio" name="tf-${t.id}" ${a?.[t.id]===v?'checked':''} onchange="chooseTF('${t.id}',${v})">${v?'Đúng':'Sai'}</label>`).join('')}</div>`).join('');return `<label for="essay">Bài làm của em</label><textarea id="essay" oninput="writeEssay(this.value)" placeholder="Nhập câu trả lời...">${esc(a||'')}</textarea>`}
 function feedback(q){let a=s.answers[q.id];if(['essay','short_answer'].includes(q.type))return `<div class="feedback"><b>Đáp án tham khảo (giáo viên đánh giá)</b><br>${esc(q.answer)}<br><small>${esc(q.grading_guidance||'')}</small></div>`;if(q.type==='single_choice')return `<div class="feedback ${a===q.answer?'':'wrong'}"><b>${a===q.answer?'Chính xác!':a?'Chưa đúng.':'Chưa trả lời.'}</b><br>${esc(q.explanation||q.answer)}</div>`;return `<div class="feedback">${q.statements.map(t=>`${t.id}) ${typeof a?.[t.id]!=='boolean'?'Chưa trả lời':a[t.id]===t.answer?'✓ Chính xác':'✗ Chưa đúng'} — Đáp án: ${t.answer?'Đúng':'Sai'}`).join('<br>')}</div>`}
 function render(){let q=byId[s.ids[s.index]];app.innerHTML=`<div class="row"><div><b>${esc(s.name)}</b> · ${s.mode==='exam'?'THI THỬ':'ÔN LUYỆN'}<br><small>${esc(sets[s.set])}</small></div><div id="timer" class="timer"></div></div><div class="panel" style="padding:15px;margin-top:12px"><div id="progressText"></div><div class="bar"><div id="bar"></div></div></div><div class="layout"><section class="panel"><div class="row"><span class="tag">Câu ${s.index+1}/${s.ids.length} · ${types[q.type]}</span><button id="flagBtn" onclick="flag()">${s.flags[q.id]?'★ Bỏ đánh dấu':'☆ Xem lại sau'}</button></div><p class="muted">Bài ${q.topic_id} · ${esc(q.topic)} · Câu gốc ${q.section}.${q.source_number}</p>${asset(q)}<h2 class="question">${esc(q.content)}</h2>${controls(q)}<div id="feedback">${s.mode==='practice'&&s.revealed[q.id]?feedback(q):''}</div>${s.mode==='practice'?'<button onclick="reveal()">Kiểm tra đáp án</button>':''}<hr><div class="row"><button onclick="go(s.index-1)" ${s.index===0?'disabled':''}>← Câu trước</button><button onclick="clearAnswer()">Xóa trả lời</button><button class="primary" onclick="go(s.index+1)" ${s.index===s.ids.length-1?'disabled':''}>Câu tiếp →</button></div></section><aside class="panel"><h3>Danh sách câu hỏi</h3><div class="navgrid" id="nav"></div><p><small>🟩 Đã làm · 🟨 Làm một phần · ★ Xem lại</small></p><button class="primary wide" onclick="submitAsk()">Nộp bài</button><p><button class="wide" onclick="home()">Về trang chủ (lưu bài)</button></p><small>Thời gian thi vẫn chạy khi rời trang.</small></aside></div>`;progress();tick()}
@@ -23,7 +2695,7 @@ function submitAsk(){if(expired())return finish(true);if(confirm(`Em đã hoàn 
 function score(){let right=0,total=0,essay=0;for(let id of s.ids){let q=byId[id],a=s.answers[id];if(q.type==='single_choice'){total++;right+=Number(a===q.answer)}else if(q.type==='true_false_group'){for(let t of q.statements){total++;right+=Number(a?.[t.id]===t.answer)}}else essay++}return{right,total,essay}}
 function answerText(q){let a=s.answers[q.id];if(q.type==='true_false_group')return q.statements.map(t=>t.id+') '+(typeof a?.[t.id]==='boolean'?(a[t.id]?'Đúng':'Sai'):'Chưa trả lời')).join('; ');if(q.type==='single_choice')return a? a+'. '+(q.options.find(o=>o.id===a)?.text||''):'Chưa trả lời';return a?.trim()||'Chưa trả lời'}
 function results(){let r=score();app.innerHTML=`<section class="hero"><small>KẾT QUẢ HỌC TẬP</small><h1>Hoàn thành bài làm!</h1><p>${esc(s.name)} · ${esc(sets[s.set])}</p><small>${s.auto?'Đã tự động nộp khi hết giờ.':'Đã nộp bài.'}</small></section><section class="panel"><div class="stats"><div><small>Khách quan đúng</small><div class="stat">${r.right}/${r.total}</div></div><div><small>Tỉ lệ đúng khách quan</small><div class="stat">${r.total?Math.round(r.right/r.total*100)+'%':'—'}</div></div><div><small>Câu đã hoàn thành</small><div class="stat">${tally()}/${s.ids.length}</div></div></div><p>${r.essay} câu tự luận hoặc trả lời ngắn cần giáo viên đánh giá. Không quy đổi sang điểm 10 vì tài liệu gốc chưa có thang điểm.</p><div class="row"><button class="primary" onclick="home()">Về trang chủ / Làm bài mới</button><button onclick="exportResult()">Lưu kết quả JSON</button><button onclick="window.print()">In kết quả</button></div></section><section class="panel"><h2>Đối chiếu từng câu</h2>${s.ids.map((id,i)=>{let q=byId[id];return `<details><summary>Câu ${i+1} · ${types[q.type]} · ${['essay','short_answer'].includes(q.type)?'Tự đối chiếu':q.type==='single_choice'?(s.answers[id]===q.answer?'Đúng':'Sai / bỏ trống'):'Xem từng ý'}</summary>${asset(q)}<p class="question">${esc(q.content)}</p>${q.type==='true_false_group'?q.statements.map(t=>`<p>${t.id}) ${esc(t.text)}</p>`).join(''):q.type==='single_choice'?q.options.map(o=>`<p>${o.id}. ${esc(o.text)}</p>`).join(''):''}<p class="question"><b>Em trả lời:</b> ${esc(answerText(q))}</p>${feedback(q)}</details>`}).join('')}</section>`}
-function exportResult(){let data={...s,score:score(),responses:s.ids.map(id=>({id,question:byId[id].content,response:s.answers[id]??null,correct_answer:byId[id].answer}))};let u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='ket-qua-tin-hoc-6.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}const historyKey='tin6-61-hki-history-v3', configKey='tin6-61-hki-config-v3';
+function exportResult(){let data={...s,score:score(),responses:s.ids.map(id=>({id,question:byId[id].content,response:s.answers[id]??null,correct_answer:byId[id].answer}))};let u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='ket-qua-tin-hoc-7.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}const historyKey='tin7-61-hki-history-v3', configKey='tin7-61-hki-config-v3';
 function readLocal(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 let history=readLocal(historyKey,[]), config=readLocal(configKey,{mc:1,tf:1,approved:false});
 function persist(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{storageOK=false;return false}}
@@ -44,13 +2716,13 @@ const baseHome=home;home=function(){baseHome();app.insertAdjacentHTML('beforeend
 function showHistory(){let name=$('name')?.value.trim()||s?.name;if(!name){alert('Nhập tên hoặc mã học sinh trước.');return}app.innerHTML=historyPanel(name)+'<button onclick="home()">Trang chủ</button>'}
 const oldFeedback=feedback;feedback=function(q){if(q.type==='short_answer'&&!evaluate(q,s.answers[q.id],s.config||config).manual){let e=evaluate(q,s.answers[q.id],s.config||config);return `<div class="feedback">${e.status==='correct'?'Đúng':e.status==='blank'?'Chưa trả lời':'Chưa đúng'} · Đáp án được chấp nhận: ${esc((s.config||config).short[q.id].join(' / '))}<br>Đáp án gốc: ${esc(q.answer)}</div>`}return oldFeedback(q)};const baseStart=start;start=function(){baseStart();if(s&&!s.finished&&!s.config){s.config=JSON.parse(JSON.stringify(config));s.attemptId=Date.now()+'-'+Math.random().toString(36).slice(2);save()}};
 
-const bankKey='tin6-61-bank-v3', policyKey='tin6-61-policy-v3';
+const bankKey='tin7-61-bank-v3', policyKey='tin7-61-policy-v3';
 let policy=readLocal(policyKey,{minutes:45,count:25,shuffleQ:true,shuffleA:false});
 const originalBank=JSON.parse(JSON.stringify(bank));
 function install(b){Q.splice(0,Q.length,...b.questions);Object.keys(byId).forEach(k=>delete byId[k]);Q.forEach(q=>byId[q.id]=q);bank.assets=b.assets||{};bank.topics=b.topics||[];Object.keys(sets).filter(k=>/^t\d+$/.test(k)).forEach(k=>delete sets[k]);bank.topics.forEach(t=>sets['t'+t.id]='Chủ đề '+t.id+' – '+t.name);}
 let savedBank=readLocal(bankKey,null);if(savedBank)install(savedBank);
 function validateBank(b){if(!b||!Array.isArray(b.questions)||!b.questions.length)throw Error('Thiếu danh sách questions');let ids=new Set();for(let q of b.questions){if(!/^[\w-]+$/.test(q.id)||ids.has(q.id)||typeof q.content!=='string'||!['single_choice','true_false_group','essay','short_answer'].includes(q.type))throw Error('ID, nội dung hoặc dạng câu không hợp lệ: '+q.id);ids.add(q.id);if(q.points!=null&&(!Number.isFinite(q.points)||q.points<=0))throw Error('Điểm phải lớn hơn 0');if(q.type==='single_choice'&&(!Array.isArray(q.options)||q.options.length<2||new Set(q.options.map(o=>o.id)).size!==q.options.length||q.options.some(o=>!/^\w+$/.test(o.id)||typeof o.text!=='string')||!q.options.some(o=>o.id===q.answer)))throw Error('Phương án/đáp án lỗi: '+q.id);if(q.type==='true_false_group'&&(!Array.isArray(q.statements)||!q.statements.length||new Set(q.statements.map(t=>t.id)).size!==q.statements.length||q.statements.some(t=>!/^\w+$/.test(t.id)||typeof t.text!=='string'||typeof t.answer!=='boolean')))throw Error('Đúng/sai lỗi: '+q.id);if(['essay','short_answer'].includes(q.type)&&typeof q.answer!=='string')throw Error('Thiếu đáp án mẫu');if(!Array.isArray(q.assets)||q.assets.some(id=>!b.assets?.[id]))throw Error('Thiếu sơ đồ: '+q.id);}}
-function snapshot(){s.snapshot=JSON.parse(JSON.stringify(s.ids.map(id=>byId[id])));s.assetSnapshot=JSON.parse(JSON.stringify(bank.assets||{}));s.config=JSON.parse(JSON.stringify(config));}
+function snapshot(){s.snapshot=JSON.parse(JSON.stringify(s.ids.map(id=>byId[id])));s.assetSnapshot=JSON.parse(JSON.stringify(bank.assets));s.config=JSON.parse(JSON.stringify(config));}
 function withSnapshot(a,fn){if(!a?.snapshot)return fn();let old={...byId},assets=bank.assets;try{a.snapshot.forEach(q=>byId[q.id]=q);bank.assets=a.assetSnapshot||assets;return fn()}finally{Object.keys(byId).forEach(k=>delete byId[k]);Object.assign(byId,old);bank.assets=assets}}
 const v3OldEvaluate=evaluate;evaluate=function(q,a,c){let e=v3OldEvaluate(q,a,c);if(!e.manual&&q.points!=null)e.units.forEach(u=>u.weight=q.points/e.units.length);return e};
 const v3OldScore=score;score=function(a=s){return withSnapshot(a,()=>v3OldScore(a))};
